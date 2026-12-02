@@ -1,0 +1,92 @@
+{
+  "n_samples": 50,
+  "ragas_version": "0.4.4",
+  "judge_model": "openai/gpt-oss-120b",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "strictness": 1,
+  "has_legacy_context_relevancy_attr": false,
+  "faithfulness": {
+    "n": 50,
+    "wins": 24,
+    "losses": 0,
+    "ties": 26,
+    "tie_rate": 0.52,
+    "acc_random_tie": 0.8,
+    "acc_random_ci95": [
+      0.68,
+      0.9
+    ],
+    "acc_half_tie": 0.74,
+    "acc_half_ci95": [
+      0.67,
+      0.81
+    ],
+    "mean_high": 0.9910714375,
+    "mean_low": 0.2691413103448276,
+    "nan_or_pydantic_errors": 26
+  },
+  "answer_relevancy": {
+    "n": 50,
+    "wins": 27,
+    "losses": 14,
+    "ties": 9,
+    "tie_rate": 0.18,
+    "acc_random_tie": 0.62,
+    "acc_random_ci95": [
+      0.48,
+      0.76
+    ],
+    "acc_half_tie": 0.63,
+    "acc_half_ci95": [
+      0.51,
+      0.7502499999999986
+    ],
+    "mean_high": 0.9026793399999999,
+    "mean_low": 0.60982932,
+    "nan_or_pydantic_errors": 0
+  },
+  "comparison_vs_paper_impl": {
+    "faith_high": {
+      "valid_n": 32,
+      "pearson_r": 1.0,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.9999999999999999,
+      "mae": 0.0011160625000000007,
+      "rmse": 0.006313402895824094,
+      "exact_match_rate": 0.96875,
+      "within_005_rate": 1.0
+    },
+    "faith_low": {
+      "valid_n": 29,
+      "pearson_r": 0.8928783070150299,
+      "pearson_p": 7.450966409726977e-11,
+      "spearman_rho": 0.8671661501202946,
+      "mae": 0.06195741379310346,
+      "rmse": 0.11573661242234456,
+      "exact_match_rate": 0.6206896551724138,
+      "within_005_rate": 0.6551724137931034
+    },
+    "ar_high": {
+      "valid_n": 50,
+      "pearson_r": 0.6165435359531592,
+      "pearson_p": 1.8671481841956476e-06,
+      "spearman_rho": 0.5658646714858554,
+      "mae": 0.04843892,
+      "rmse": 0.07500363975514789,
+      "exact_match_rate": 0.02,
+      "within_005_rate": 0.72
+    },
+    "ar_low": {
+      "valid_n": 50,
+      "pearson_r": -0.030441253558427403,
+      "pearson_p": 0.8337797622931703,
+      "spearman_rho": 0.2569739687527228,
+      "mae": 0.34251228000000006,
+      "rmse": 0.5400105205555906,
+      "exact_match_rate": 0.08,
+      "within_005_rate": 0.42
+    },
+    "lib_ar_low_zero_count_noncommittal": 17,
+    "paper_ar_low_zero_count": 0
+  }
+}

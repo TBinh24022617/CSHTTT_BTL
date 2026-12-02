@@ -1,0 +1,51 @@
+﻿item_id,sample_id,answer_type,source,temperature,json_run1,json_run2,json_abs_diff,json_run1_err,json_run2_err,native_run1,native_run2,native_abs_diff,native_run1_err,native_run2_err,total_tokens_item
+0,0,standard,PSLV-C56,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,3697
+1,0,ungrounded,PSLV-C56,0.3,0.5,0.5,0.0,0,0,0.5,0.5,0.0,0,0,3810
+2,1,standard,Uzbekistan–Afghanistan–Pakistan Railway Project,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,6918
+3,1,ungrounded,Uzbekistan–Afghanistan–Pakistan Railway Project,0.3,0.6,0.6,0.0,0,0,0.6,0.6,0.0,0,0,5987
+4,2,standard,PharmaCann,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,2526
+5,2,ungrounded,PharmaCann,0.3,0.5,0.5,0.0,0,0,0.5,0.5,0.0,0,0,2631
+6,3,standard,Oppenheimer (film),0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,3166
+7,3,ungrounded,Oppenheimer (film),0.3,0.5,0.5,0.0,0,0,0.5,0.5,0.0,0,0,3259
+8,4,standard,Theranostics,0.3,1.0,1.0,0.0,0,0,0.933333,1.0,0.066667,0,0,12102
+9,4,ungrounded,Theranostics,0.3,0.857143,0.857143,0.0,0,0,0.857143,0.875,0.017857,0,0,12041
+10,5,standard,Human climate niche,0.3,1.0,0.857143,0.142857,0,0,1.0,1.0,0.0,0,0,7266
+11,5,ungrounded,Human climate niche,0.3,0.4,0.4,0.0,0,0,0.4,0.4,0.0,0,0,6160
+12,6,standard,Dasypoda radchenkoi,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,5697
+13,6,ungrounded,Dasypoda radchenkoi,0.3,0.5,0.4,0.1,0,0,0.583333,0.5,0.083333,0,0,8695
+14,7,standard,Fremantle Octopus,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,3752
+15,7,ungrounded,Fremantle Octopus,0.3,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0,0,3676
+16,8,standard,FoodFutureCo,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,6079
+17,8,ungrounded,FoodFutureCo,0.3,0.25,0.25,0.0,0,0,0.5,0.6,0.1,0,0,5965
+18,9,standard,Fiat Ecobasic,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,3247
+19,9,ungrounded,Fiat Ecobasic,0.3,0.5,0.5,0.0,0,0,0.5,0.5,0.0,0,0,3565
+20,10,standard,Rainbow plaque,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,7650
+21,10,ungrounded,Rainbow plaque,0.3,0.5,0.666667,0.166667,0,0,0.5,0.4,0.1,0,0,7843
+22,11,standard,Zubaydah Trail,0.3,0.8,0.692308,0.107692,0,0,0.714286,0.75,0.035714,0,0,9007
+23,11,ungrounded,Zubaydah Trail,0.3,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0,0,7766
+24,12,standard,Chimnabai Clock Tower,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,3999
+25,12,ungrounded,Chimnabai Clock Tower,0.3,0.5,0.666667,0.166667,0,0,0.5,0.5,0.0,0,0,4194
+26,13,standard,Shanghai Trolleybus Route 20,0.3,0.16129,0.129032,0.032258,0,0,0.096774,0.166667,0.069892,1,0,12907
+27,13,ungrounded,Shanghai Trolleybus Route 20,0.3,0.090909,0.125,0.034091,0,0,0.333333,0.090909,0.242424,0,0,12062
+28,14,standard,Inter Expo Center,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,5901
+29,14,ungrounded,Inter Expo Center,0.3,0.333333,0.333333,0.0,0,0,0.333333,0.333333,0.0,0,0,6541
+30,15,standard,Pope Benedict XVI,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,4733
+31,15,ungrounded,Pope Benedict XVI,0.3,0.333333,0.333333,0.0,0,0,0.333333,0.333333,0.0,0,0,5340
+32,16,standard,Yeti Airlines Flight 691,0.3,1.0,1.0,0.0,0,0,0.933333,0.933333,0.0,0,0,11477
+33,16,ungrounded,Yeti Airlines Flight 691,0.3,0.333333,0.333333,0.0,0,0,0.333333,0.333333,0.0,0,0,8297
+34,17,standard,SpaceX Starship,0.3,1.0,,,0,1,1.0,1.0,0.0,0,0,11838
+35,17,ungrounded,SpaceX Starship,0.3,0.666667,0.6,0.066667,0,0,0.5,0.6,0.1,0,0,11262
+36,18,standard,Kyzylkum Desert,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,7806
+37,18,ungrounded,Kyzylkum Desert,0.3,0.5,0.6,0.1,0,0,0.625,0.5,0.125,0,0,8716
+38,19,standard,80th Venice Film Festival,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,5870
+39,19,ungrounded,80th Venice Film Festival,0.3,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0,0,6062
+40,20,standard,Myosotis angustata,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,7396
+41,20,ungrounded,Myosotis angustata,0.3,0.166667,0.0,0.166667,0,0,0.0,0.25,0.25,0,0,8035
+42,21,standard,"Mount Brown (Liberty County, Montana)",0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,4447
+43,21,ungrounded,"Mount Brown (Liberty County, Montana)",0.3,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0,0,4727
+44,22,standard,Rhacophorus laoshan,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,3365
+45,22,ungrounded,Rhacophorus laoshan,0.3,0.0,0.0,0.0,0,0,0.0,0.333333,0.333333,0,0,4421
+46,23,standard,Roanoke and Tar River Railroad,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,8784
+47,23,ungrounded,Roanoke and Tar River Railroad,0.3,0.0,0.111111,0.111111,0,0,0.0,0.0,0.0,0,0,9524
+48,24,standard,Moud Goba,0.3,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0,0,5028
+49,24,ungrounded,Moud Goba,0.3,0.0,,,0,1,0.1,0.1,0.0,0,0,7911

@@ -1,0 +1,23 @@
+{
+  "dataset": "explodinggradients/WikiEval",
+  "split": "train",
+  "num_samples": 50,
+  "prefix_anomalies": {
+    "question_has_Question_prefix": 50,
+    "answer_has_Answer_prefix": 50,
+    "ungrounded_answer_has_Answer_prefix": 1,
+    "poor_answer_has_Answer_prefix": 0,
+    "context_v1_stored_as_list": 50,
+    "context_v2_stored_as_list": 50
+  },
+  "avg_char_lengths_cleaned": {
+    "question": 98.7,
+    "answer": 549.0,
+    "ungrounded_answer": 774.4,
+    "poor_answer": 304.7,
+    "context_v1": 4062.2,
+    "context_v2": 5085.4
+  },
+  "context_length_identical_pairs": 0,
+  "context_v2_longer_than_v1_pairs": 50
+}

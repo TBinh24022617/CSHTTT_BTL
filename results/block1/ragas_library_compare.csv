@@ -1,0 +1,51 @@
+﻿sample_id,source,ragas_pkg_version,lib_faith_high,lib_faith_low,lib_faith_nan_err,lib_ar_high,lib_ar_low,lib_ar_nan_err,latency_sec
+0,PSLV-C56,0.4.4,1.0,0.5,0,0.939871,0.0,0,20.285
+1,Uzbekistan–Afghanistan–Pakistan Railway Project,0.4.4,1.0,,1,0.912394,0.912394,0,26.168
+2,PharmaCann,0.4.4,1.0,0.5,0,0.927708,0.927708,0,30.337
+3,Oppenheimer (film),0.4.4,1.0,0.5,0,0.996759,0.938595,0,20.281
+4,Theranostics,0.4.4,1.0,,1,0.848333,1.0,0,27.199
+5,Human climate niche,0.4.4,,0.333333,1,0.846092,1.0,0,26.302
+6,Dasypoda radchenkoi,0.4.4,1.0,,1,0.825605,0.0,0,21.365
+7,Fremantle Octopus,0.4.4,1.0,0.0,0,0.956581,0.950251,0,22.425
+8,FoodFutureCo,0.4.4,1.0,0.5,0,0.889387,0.889387,0,26.805
+9,Fiat Ecobasic,0.4.4,1.0,0.75,0,1.0,1.0,0,24.553
+10,Rainbow plaque,0.4.4,,,1,0.906545,0.959012,0,26.795
+11,Zubaydah Trail,0.4.4,0.714286,0.0,0,0.915218,0.914596,0,28.263
+12,Chimnabai Clock Tower,0.4.4,1.0,0.5,0,0.950279,0.950279,0,23.701
+13,Shanghai Trolleybus Route 20,0.4.4,,,1,0.957637,0.965473,0,21.814
+14,Inter Expo Center,0.4.4,1.0,0.333333,0,0.95767,0.959858,0,28.021
+15,Pope Benedict XVI,0.4.4,1.0,0.333333,0,0.956188,0.0,0,24.812
+16,Yeti Airlines Flight 691,0.4.4,,0.333333,1,1.0,1.0,0,25.535
+17,SpaceX Starship,0.4.4,,0.714286,1,0.814359,0.985004,0,28.72
+18,Kyzylkum Desert,0.4.4,1.0,0.625,0,0.881868,0.827829,0,27.937
+19,80th Venice Film Festival,0.4.4,1.0,0.0,0,0.95598,0.0,0,23.473
+20,Myosotis angustata,0.4.4,1.0,0.25,0,0.997536,0.859187,0,26.075
+21,"Mount Brown (Liberty County, Montana)",0.4.4,1.0,0.0,0,0.917857,0.917857,0,22.397
+22,Rhacophorus laoshan,0.4.4,1.0,0.0,0,0.893226,0.952506,0,22.207
+23,Roanoke and Tar River Railroad,0.4.4,,,1,0.765737,0.972296,0,28.463
+24,Moud Goba,0.4.4,1.0,,1,0.645957,0.0,0,24.475
+25,Modernizing Opioid Treatment Access Act,0.4.4,1.0,,1,0.898591,0.898591,0,29.068
+26,Gaucho Americano,0.4.4,1.0,0.0,0,0.89122,0.0,0,24.175
+27,Blakistonia plata,0.4.4,1.0,0.0,0,0.947162,0.0,0,25.411
+28,Turkish Women's Football Super League,0.4.4,,0.166667,1,0.846873,0.932229,0,28.854
+29,"Tomb of Alexander Stewart, Earl of Buchan",0.4.4,,,1,0.879966,0.0,0,23.964
+30,5th Guards Tank Brigade,0.4.4,1.0,0.5,0,0.940017,0.0,0,23.264
+31,Siege of Mariupol,0.4.4,1.0,,1,0.936291,0.0,0,27.573
+32,International sanctions during the Russo-Ukrainian War,0.4.4,,,1,0.927512,0.959758,0,37.223
+33,Sri Lankan economic crisis (2019–present),0.4.4,,,1,0.95152,0.0,0,29.986
+34,2022 Hormozgan earthquakes,0.4.4,1.0,0.166667,0,0.837976,0.674546,0,29.752
+35,Highland Park parade shooting,0.4.4,1.0,0.0,0,0.71315,0.0,0,22.612
+36,Controversies involving Uber,0.4.4,1.0,,1,0.958456,1.0,0,28.499
+37,Moore County substation attack,0.4.4,1.0,0.0,0,0.618717,0.0,0,27.44
+38,2023 Manipur violence,0.4.4,,,1,0.959425,0.981124,0,37.796
+39,2023 Chinese balloon incident,0.4.4,1.0,0.0,0,0.973123,0.824433,0,27.793
+40,2023 Afghanistan cold snap,0.4.4,,,1,0.929739,0.0,0,26.715
+41,GPT-4,0.4.4,,,1,0.935731,0.935731,0,27.128
+42,Myanmar civil war (2021–present),0.4.4,,,1,0.787074,0.96712,0,26.216
+43,Miss Grand Dominican Republic 2023,0.4.4,1.0,0.166667,0,0.956187,0.777826,0,27.691
+44,Wagner Group rebellion,0.4.4,,0.076923,1,0.941221,0.0,0,24.21
+45,2022 Sheffield gas supply outage,0.4.4,1.0,0.555556,0,0.97134,0.0,0,29.19
+46,Mahsa Amini protests,0.4.4,,,1,0.805206,1.0,0,27.897
+47,Volcanism on Venus,0.4.4,,,1,0.998751,0.950806,0,25.666
+48,Pandemic prevention,0.4.4,1.0,,1,1.0,0.70707,0,27.53
+49,Jupiter Icy Moons Explorer,0.4.4,,,1,0.869932,0.0,0,26.954

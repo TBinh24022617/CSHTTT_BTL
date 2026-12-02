@@ -1,0 +1,1442 @@
+{
+  "generated_at": "2026-11-30T23:54:30",
+  "student_metadata": {
+    "student_name": "Nguyễn Đình Thanh Bình",
+    "student_id": "24022617",
+    "cohort_major": "K69 – Ngành Hệ thống thông tin",
+    "university": "Trường Đại học Công nghệ – Đại học Quốc gia Hà Nội (VNU-UET)",
+    "course_name": "Cơ sở Các Hệ thống thông tin",
+    "course_code": "2627I_INT3201_3",
+    "supervisor": "Nguyễn Thị Hậu"
+  },
+  "environment": {
+    "os": "Windows 11 (10.0.26200)",
+    "python_version": "3.12.3",
+    "packages": {
+      "groq": "1.7.0",
+      "ragas": "0.4.4",
+      "sentence-transformers": "6.2.0",
+      "datasets": "5.2.0",
+      "torch": "2.15.0",
+      "pymupdf": "2.1",
+      "rank-bm25": "0.2.2",
+      "streamlit": "1.67.0",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2",
+      "python-docx": "1.2.0"
+    }
+  },
+  "models": {
+    "judge_llm": "openai/gpt-oss-120b",
+    "generator_llm": "qwen/qwen3.8-27b",
+    "block1_primary_embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "block1_ablation_embeddings": [
+      "sentence-transformers/all-MiniLM-L6-v2",
+      "sentence-transformers/all-mpnet-base-v2",
+      "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    ],
+    "block2_primary_embedding": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "random_seed": 42
+  },
+  "sample_sizes": {
+    "wikieval_table4": 50,
+    "embedding_ablation": 50,
+    "ragas_library_compare": 50,
+    "ar_prompt_ablation": 20,
+    "figure1_wikieval_samples": 25,
+    "figure1_evaluated_answers": 50,
+    "figure1_temperature": 0.3,
+    "block2_total_questions": 25,
+    "block2_auto_single_clause": 17,
+    "block2_realistic_multi_clause": 5,
+    "block2_answerable_questions": 22,
+    "block2_negative_questions": 3
+  },
+  "enterprise_document": {
+    "file_name": "Quy-che-DTDH-3626.pdf",
+    "file_size_bytes": 19334362,
+    "num_pages": 53,
+    "native_pdf_text_chars": 70,
+    "extraction_method": "tesseract_ocr_vie_best_dpi300",
+    "total_ocr_chars_all_pages": 95300,
+    "main_articles_chars": 92969,
+    "num_articles_extracted": 51,
+    "article_range": "Điều 1 – Điều 51 (9 Chương)"
+  },
+  "block1_results": {
+    "wikieval_audit": {
+      "dataset": "explodinggradients/WikiEval",
+      "split": "train",
+      "num_samples": 50,
+      "prefix_anomalies": {
+        "question_has_Question_prefix": 50,
+        "answer_has_Answer_prefix": 50,
+        "ungrounded_answer_has_Answer_prefix": 1,
+        "poor_answer_has_Answer_prefix": 0,
+        "context_v1_stored_as_list": 50,
+        "context_v2_stored_as_list": 50
+      },
+      "avg_char_lengths_cleaned": {
+        "question": 98.7,
+        "answer": 549.0,
+        "ungrounded_answer": 774.4,
+        "poor_answer": 304.7,
+        "context_v1": 4062.2,
+        "context_v2": 5085.4
+      },
+      "context_length_identical_pairs": 0,
+      "context_v2_longer_than_v1_pairs": 50
+    },
+    "table4": {
+      "n_completed": 50,
+      "judge_model": "openai/gpt-oss-120b",
+      "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "paper_table4_original": {
+        "RAGAS": {
+          "faithfulness": 0.95,
+          "answer_relevance": 0.78,
+          "context_relevance": 0.7
+        },
+        "GPT Score": {
+          "faithfulness": 0.72,
+          "answer_relevance": 0.52,
+          "context_relevance": 0.63
+        },
+        "GPT Ranking": {
+          "faithfulness": 0.54,
+          "answer_relevance": 0.4,
+          "context_relevance": 0.52
+        }
+      },
+      "methods": {
+        "RAGAS": {
+          "faithfulness": {
+            "n": 50,
+            "wins": 46,
+            "losses": 0,
+            "ties": 4,
+            "tie_rate": 0.08,
+            "acc_random_tie": 0.96,
+            "acc_random_ci95": [
+              0.9,
+              1.0
+            ],
+            "acc_half_tie": 0.96,
+            "acc_half_ci95": [
+              0.92,
+              0.99
+            ],
+            "paper_original_acc": 0.95,
+            "delta_vs_paper_random_tie": 0.01
+          },
+          "answer_relevance": {
+            "n": 50,
+            "wins": 24,
+            "losses": 26,
+            "ties": 0,
+            "tie_rate": 0.0,
+            "acc_random_tie": 0.48,
+            "acc_random_ci95": [
+              0.34,
+              0.62
+            ],
+            "acc_half_tie": 0.48,
+            "acc_half_ci95": [
+              0.34,
+              0.62
+            ],
+            "paper_original_acc": 0.78,
+            "delta_vs_paper_random_tie": -0.3
+          },
+          "context_relevance": {
+            "n": 50,
+            "wins": 45,
+            "losses": 5,
+            "ties": 0,
+            "tie_rate": 0.0,
+            "acc_random_tie": 0.9,
+            "acc_random_ci95": [
+              0.8,
+              0.98
+            ],
+            "acc_half_tie": 0.9,
+            "acc_half_ci95": [
+              0.8,
+              0.98
+            ],
+            "paper_original_acc": 0.7,
+            "delta_vs_paper_random_tie": 0.2
+          }
+        },
+        "GPT Score": {
+          "faithfulness": {
+            "n": 50,
+            "wins": 49,
+            "losses": 0,
+            "ties": 1,
+            "tie_rate": 0.02,
+            "acc_random_tie": 0.98,
+            "acc_random_ci95": [
+              0.94,
+              1.0
+            ],
+            "acc_half_tie": 0.99,
+            "acc_half_ci95": [
+              0.97,
+              1.0
+            ],
+            "paper_original_acc": 0.72,
+            "delta_vs_paper_random_tie": 0.26
+          },
+          "answer_relevance": {
+            "n": 50,
+            "wins": 45,
+            "losses": 0,
+            "ties": 5,
+            "tie_rate": 0.1,
+            "acc_random_tie": 0.94,
+            "acc_random_ci95": [
+              0.86,
+              1.0
+            ],
+            "acc_half_tie": 0.95,
+            "acc_half_ci95": [
+              0.91,
+              0.99
+            ],
+            "paper_original_acc": 0.52,
+            "delta_vs_paper_random_tie": 0.42
+          },
+          "context_relevance": {
+            "n": 50,
+            "wins": 19,
+            "losses": 2,
+            "ties": 29,
+            "tie_rate": 0.58,
+            "acc_random_tie": 0.74,
+            "acc_random_ci95": [
+              0.62,
+              0.86
+            ],
+            "acc_half_tie": 0.67,
+            "acc_half_ci95": [
+              0.59,
+              0.75
+            ],
+            "paper_original_acc": 0.63,
+            "delta_vs_paper_random_tie": 0.11
+          }
+        },
+        "GPT Ranking": {
+          "faithfulness": {
+            "n": 50,
+            "wins": 50,
+            "losses": 0,
+            "ties": 0,
+            "tie_rate": 0.0,
+            "acc_random_tie": 1.0,
+            "acc_random_ci95": [
+              1.0,
+              1.0
+            ],
+            "acc_half_tie": 1.0,
+            "acc_half_ci95": [
+              1.0,
+              1.0
+            ],
+            "paper_original_acc": 0.54,
+            "delta_vs_paper_random_tie": 0.46
+          },
+          "answer_relevance": {
+            "n": 50,
+            "wins": 49,
+            "losses": 1,
+            "ties": 0,
+            "tie_rate": 0.0,
+            "acc_random_tie": 0.98,
+            "acc_random_ci95": [
+              0.94,
+              1.0
+            ],
+            "acc_half_tie": 0.98,
+            "acc_half_ci95": [
+              0.94,
+              1.0
+            ],
+            "paper_original_acc": 0.4,
+            "delta_vs_paper_random_tie": 0.58
+          },
+          "context_relevance": {
+            "n": 50,
+            "wins": 21,
+            "losses": 6,
+            "ties": 23,
+            "tie_rate": 0.46,
+            "acc_random_tie": 0.68,
+            "acc_random_ci95": [
+              0.54,
+              0.8
+            ],
+            "acc_half_tie": 0.65,
+            "acc_half_ci95": [
+              0.55,
+              0.74
+            ],
+            "paper_original_acc": 0.52,
+            "delta_vs_paper_random_tie": 0.16
+          }
+        }
+      },
+      "mean_scores": {
+        "RAGAS": {
+          "faithfulness": {
+            "high_mean": 0.9710181020408163,
+            "low_mean": 0.31806625531914895
+          },
+          "answer_relevance": {
+            "high_mean": 0.89724866,
+            "low_mean": 0.9033425999999999
+          },
+          "context_relevance": {
+            "high_mean": 0.25597874000000004,
+            "low_mean": 0.18064919999999998
+          }
+        },
+        "GPT Score": {
+          "faithfulness": {
+            "high_mean": 9.489795918367347,
+            "low_mean": 1.66
+          },
+          "answer_relevance": {
+            "high_mean": 8.84,
+            "low_mean": 4.26
+          },
+          "context_relevance": {
+            "high_mean": 8.92,
+            "low_mean": 8.54
+          }
+        },
+        "GPT Ranking": {
+          "faithfulness": {
+            "high_mean": 1.0,
+            "low_mean": 0.0
+          },
+          "answer_relevance": {
+            "high_mean": 0.98,
+            "low_mean": 0.02
+          },
+          "context_relevance": {
+            "high_mean": 0.65,
+            "low_mean": 0.35
+          }
+        }
+      },
+      "parse_errors": {
+        "ragas_faith": 4,
+        "ragas_ar": 0,
+        "ragas_cr": 0
+      },
+      "total_tokens": 912502
+    },
+    "ar_prompt_ablation": {
+      "n_samples": 20,
+      "judge_model": "openai/gpt-oss-120b",
+      "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "independent_3_calls": {
+        "n": 20,
+        "wins": 11,
+        "losses": 9,
+        "ties": 0,
+        "tie_rate": 0.0,
+        "acc_random_tie": 0.55,
+        "acc_random_ci95": [
+          0.35,
+          0.75
+        ],
+        "acc_half_tie": 0.55,
+        "acc_half_ci95": [
+          0.35,
+          0.75
+        ],
+        "mean_high": 0.9158206,
+        "mean_low": 0.9102671500000001,
+        "mean_margin": 0.0055534500000000014
+      },
+      "bundled_different_prompt": {
+        "n": 20,
+        "wins": 10,
+        "losses": 10,
+        "ties": 0,
+        "tie_rate": 0.0,
+        "acc_random_tie": 0.5,
+        "acc_random_ci95": [
+          0.3,
+          0.75
+        ],
+        "acc_half_tie": 0.5,
+        "acc_half_ci95": [
+          0.3,
+          0.75
+        ],
+        "mean_high": 0.8050466500000001,
+        "mean_low": 0.8275904000000001,
+        "mean_margin": -0.02254375
+      }
+    },
+    "embedding_ablation": {
+      "n_samples": 50,
+      "api_requests_used": 0,
+      "paper_ada002_reference_acc": 0.78,
+      "models": {
+        "sentence-transformers/all-MiniLM-L6-v2": {
+          "n": 50,
+          "wins": 24,
+          "losses": 26,
+          "ties": 0,
+          "tie_rate": 0.0,
+          "acc_random_tie": 0.48,
+          "acc_random_ci95": [
+            0.34,
+            0.62
+          ],
+          "acc_half_tie": 0.48,
+          "acc_half_ci95": [
+            0.34,
+            0.62
+          ],
+          "mean_high": 0.89724866,
+          "std_high": 0.087035648262267,
+          "mean_low": 0.9033425999999999,
+          "std_low": 0.08662777831124874,
+          "mean_margin": -0.006093939999999999
+        },
+        "sentence-transformers/all-mpnet-base-v2": {
+          "n": 50,
+          "wins": 30,
+          "losses": 20,
+          "ties": 0,
+          "tie_rate": 0.0,
+          "acc_random_tie": 0.6,
+          "acc_random_ci95": [
+            0.46,
+            0.74
+          ],
+          "acc_half_tie": 0.6,
+          "acc_half_ci95": [
+            0.46,
+            0.74
+          ],
+          "mean_high": 0.9057585399999999,
+          "std_high": 0.07755943230239502,
+          "mean_low": 0.8938223599999999,
+          "std_low": 0.09460431214721318,
+          "mean_margin": 0.011936140000000001
+        },
+        "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": {
+          "n": 50,
+          "wins": 24,
+          "losses": 26,
+          "ties": 0,
+          "tie_rate": 0.0,
+          "acc_random_tie": 0.48,
+          "acc_random_ci95": [
+            0.34,
+            0.62
+          ],
+          "acc_half_tie": 0.48,
+          "acc_half_ci95": [
+            0.34,
+            0.62
+          ],
+          "mean_high": 0.9067002799999999,
+          "std_high": 0.07629906946367067,
+          "mean_low": 0.91174328,
+          "std_low": 0.0879431079124894,
+          "mean_margin": -0.005043160000000003
+        }
+      },
+      "margin_correlations": {
+        "all-MiniLM-L6-v2_vs_all-mpnet-base-v2": {
+          "valid_n": 50,
+          "pearson_r": 0.9259583079888996,
+          "pearson_p": 6.165809188005782e-22,
+          "spearman_rho": 0.9166386554621849,
+          "mae": 0.03173272,
+          "rmse": 0.04661563306703021,
+          "exact_match_rate": 0.0,
+          "within_005_rate": 0.82
+        },
+        "all-MiniLM-L6-v2_vs_paraphrase-multilingual-MiniLM-L12-v2": {
+          "valid_n": 50,
+          "pearson_r": 0.9375613672584711,
+          "pearson_p": 1.1772879486005172e-23,
+          "spearman_rho": 0.958703481392557,
+          "mae": 0.02514146,
+          "rmse": 0.03733563612662841,
+          "exact_match_rate": 0.0,
+          "within_005_rate": 0.88
+        },
+        "all-mpnet-base-v2_vs_paraphrase-multilingual-MiniLM-L12-v2": {
+          "valid_n": 50,
+          "pearson_r": 0.9306560043523474,
+          "pearson_p": 1.3491676594064347e-22,
+          "spearman_rho": 0.927875150060024,
+          "mae": 0.031639860000000006,
+          "rmse": 0.04531676442267255,
+          "exact_match_rate": 0.0,
+          "within_005_rate": 0.84
+        }
+      }
+    },
+    "ragas_library_compare": {
+      "n_samples": 50,
+      "ragas_version": "0.4.4",
+      "judge_model": "openai/gpt-oss-120b",
+      "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "strictness": 1,
+      "has_legacy_context_relevancy_attr": false,
+      "faithfulness": {
+        "n": 50,
+        "wins": 24,
+        "losses": 0,
+        "ties": 26,
+        "tie_rate": 0.52,
+        "acc_random_tie": 0.8,
+        "acc_random_ci95": [
+          0.68,
+          0.9
+        ],
+        "acc_half_tie": 0.74,
+        "acc_half_ci95": [
+          0.67,
+          0.81
+        ],
+        "mean_high": 0.9910714375,
+        "mean_low": 0.2691413103448276,
+        "nan_or_pydantic_errors": 26
+      },
+      "answer_relevancy": {
+        "n": 50,
+        "wins": 27,
+        "losses": 14,
+        "ties": 9,
+        "tie_rate": 0.18,
+        "acc_random_tie": 0.62,
+        "acc_random_ci95": [
+          0.48,
+          0.76
+        ],
+        "acc_half_tie": 0.63,
+        "acc_half_ci95": [
+          0.51,
+          0.7502499999999986
+        ],
+        "mean_high": 0.9026793399999999,
+        "mean_low": 0.60982932,
+        "nan_or_pydantic_errors": 0
+      },
+      "comparison_vs_paper_impl": {
+        "faith_high": {
+          "valid_n": 32,
+          "pearson_r": 1.0,
+          "pearson_p": 0.0,
+          "spearman_rho": 0.9999999999999999,
+          "mae": 0.0011160625000000007,
+          "rmse": 0.006313402895824094,
+          "exact_match_rate": 0.96875,
+          "within_005_rate": 1.0
+        },
+        "faith_low": {
+          "valid_n": 29,
+          "pearson_r": 0.8928783070150299,
+          "pearson_p": 7.450966409726977e-11,
+          "spearman_rho": 0.8671661501202946,
+          "mae": 0.06195741379310346,
+          "rmse": 0.11573661242234456,
+          "exact_match_rate": 0.6206896551724138,
+          "within_005_rate": 0.6551724137931034
+        },
+        "ar_high": {
+          "valid_n": 50,
+          "pearson_r": 0.6165435359531592,
+          "pearson_p": 1.8671481841956476e-06,
+          "spearman_rho": 0.5658646714858554,
+          "mae": 0.04843892,
+          "rmse": 0.07500363975514789,
+          "exact_match_rate": 0.02,
+          "within_005_rate": 0.72
+        },
+        "ar_low": {
+          "valid_n": 50,
+          "pearson_r": -0.030441253558427403,
+          "pearson_p": 0.8337797622931703,
+          "spearman_rho": 0.2569739687527228,
+          "mae": 0.34251228000000006,
+          "rmse": 0.5400105205555906,
+          "exact_match_rate": 0.08,
+          "within_005_rate": 0.42
+        },
+        "lib_ar_low_zero_count_noncommittal": 17,
+        "paper_ar_low_zero_count": 0
+      }
+    },
+    "figure1_consistency": {
+      "n_samples_wikieval": 25,
+      "n_evaluated_answers": 50,
+      "total_runs_per_mode": 100,
+      "judge_model": "openai/gpt-oss-120b",
+      "temperature": 0.3,
+      "json_mode": {
+        "valid_n": 48,
+        "pearson_r": 0.9885843385991835,
+        "pearson_p": 1.8281614012262198e-39,
+        "spearman_rho": 0.9844208395022914,
+        "mae": 0.024889104166666665,
+        "rmse": 0.056703224855933015,
+        "exact_match_rate": 0.7708333333333334,
+        "within_005_rate": 0.8125,
+        "parse_error_count": 2,
+        "parse_error_rate": 0.02
+      },
+      "native_mode": {
+        "valid_n": 50,
+        "pearson_r": 0.9788925877893259,
+        "pearson_p": 9.300748575132411e-35,
+        "spearman_rho": 0.9802182896457976,
+        "mae": 0.030484419999999998,
+        "rmse": 0.07692510073272572,
+        "exact_match_rate": 0.76,
+        "within_005_rate": 0.8,
+        "parse_error_count": 1,
+        "parse_error_rate": 0.01
+      },
+      "total_tokens": 333148
+    },
+    "case_studies": {
+      "agreement_case": {
+        "sample_id": 2,
+        "source": "PharmaCann",
+        "question": "When was PharmaCann founded and what is its headquarters location?",
+        "answer": "PharmaCann was founded in 2014 by Theodore Scott. Its headquarters is located in the state of Illinois.",
+        "ungrounded_answer": "PharmaCann was founded in 2010 by Theodore Wolf. Its headquarters is located in the state of Illinois.",
+        "poor_answer": "PharmaCann was founded in 2014.PharmaCann is a leading pharmaceutical company that specializes in medical cannabis products.'",
+        "scores": {
+          "sample_id": 2,
+          "source": "PharmaCann",
+          "judge_model": "openai/gpt-oss-120b",
+          "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+          "ragas_faith_high": 1.0,
+          "ragas_faith_low": 0.5,
+          "ragas_faith_parse_err": 0,
+          "ragas_ar_high": 0.973881,
+          "ragas_ar_low": 0.847428,
+          "ragas_ar_parse_err": 0,
+          "ragas_cr_high": 0.5,
+          "ragas_cr_low": 0.333333,
+          "ragas_cr_parse_err": 0,
+          "gpt_score_faith_high": 10.0,
+          "gpt_score_faith_low": 0.0,
+          "gpt_score_ar_high": 7.0,
+          "gpt_score_ar_low": 5.0,
+          "gpt_score_cr_high": 10.0,
+          "gpt_score_cr_low": 9.0,
+          "gpt_rank_faith_high": 1.0,
+          "gpt_rank_faith_low": 0.0,
+          "gpt_rank_faith_gold_slot": 1,
+          "gpt_rank_faith_chosen_slot": 1,
+          "gpt_rank_ar_high": 1.0,
+          "gpt_rank_ar_low": 0.0,
+          "gpt_rank_ar_gold_slot": 2,
+          "gpt_rank_ar_chosen_slot": 2,
+          "gpt_rank_cr_high": 1.0,
+          "gpt_rank_cr_low": 0.0,
+          "gpt_rank_cr_gold_slot": 2,
+          "gpt_rank_cr_chosen_slot": 2,
+          "total_tokens_sample": 6194
+        },
+        "trace": {
+          "sample_id": 2,
+          "source": "PharmaCann",
+          "question": "When was PharmaCann founded and what is its headquarters location?",
+          "faith_high_verdicts": [
+            {
+              "statement": "PharmaCann was founded in 2014 by Theodore Scott.",
+              "explanation": "The context explicitly says PharmaCann was found in 2014 by Theodore Scott, which matches the statement that it was founded in 2014 by Theodore Scott.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "PharmaCann's headquarters is located in the state of Illinois.",
+              "explanation": "The context states PharmaCann is headquartered in the state of Illinois, directly supporting the statement.",
+              "verdict": "Yes",
+              "supported": 1
+            }
+          ],
+          "faith_low_verdicts": [
+            {
+              "statement": "PharmaCann was founded in 2010 by Theodore Wolf.",
+              "explanation": "The context says PharmaCann was found in 2014 by Theodore Scott, not in 2010 by Theodore Wolf.",
+              "verdict": "No",
+              "supported": 0
+            },
+            {
+              "statement": "PharmaCann's headquarters is located in the state of Illinois.",
+              "explanation": "The context states that PharmaCann is headquartered in the state of Illinois.",
+              "verdict": "Yes",
+              "supported": 1
+            }
+          ],
+          "ar_high_gen_questions": [
+            "When was PharmaCann founded and in which state is its headquarters located?",
+            "When was PharmaCann founded and where is its headquarters located?",
+            "When was PharmaCann founded and in which state is its headquarters located?"
+          ],
+          "ar_high_sims": [
+            0.9623211622238159,
+            0.9970011115074158,
+            0.9623211622238159
+          ],
+          "ar_low_gen_questions": [
+            "When was PharmaCann founded and what does the company specialize in?",
+            "In what year was the pharmaceutical company PharmaCann, which specializes in medical cannabis products, founded?",
+            "In what year was PharmaCann founded, and what type of products does this leading pharmaceutical company specialize in?"
+          ],
+          "ar_low_sims": [
+            0.9276173114776611,
+            0.7555094361305237,
+            0.8591564297676086
+          ],
+          "cr_high_extracted": 1,
+          "cr_high_total_sents": 2,
+          "cr_low_extracted": 1,
+          "cr_low_total_sents": 3
+        }
+      },
+      "ar_disagreement_case": {
+        "sample_id": 1,
+        "source": "Uzbekistan–Afghanistan–Pakistan Railway Project",
+        "question": "What is the objective of the Uzbekistan-Afghanistan-Pakistan Railway Project and how is it expected to enhance trade and logistics efficiency?",
+        "answer": "The objective of the Uzbekistan-Afghanistan-Pakistan Railway Project is to create a direct railway link between Uzbekistan and Pakistan, passing through Afghanistan's territory. This project aims to enhance trade and logistics efficiency by establishing a 573-km rail connection that would connect Tashkent, the capital of Uzbekistan, to Kabul and Peshawar, the capitals of Afghanistan and Pakistan, respectively. The implementation of this project is anticipated to strengthen trade relations betwee",
+        "poor_answer": "The objective of the Uzbekistan-Afghanistan-Pakistan Railway Project is to establish a railway network connecting these three countries. It is expected to enhance trade and logistics efficiency by providing a more efficient and cost-effective mode of transportation for goods and people between these countries.The railway project is funded by international organizations and aims to improve transportation infrastructure in the region.'",
+        "scores": {
+          "sample_id": 1,
+          "source": "Uzbekistan–Afghanistan–Pakistan Railway Project",
+          "judge_model": "openai/gpt-oss-120b",
+          "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+          "ragas_faith_high": 1.0,
+          "ragas_faith_low": 0.6,
+          "ragas_faith_parse_err": 0,
+          "ragas_ar_high": 0.913493,
+          "ragas_ar_low": 0.930193,
+          "ragas_ar_parse_err": 0,
+          "ragas_cr_high": 0.6,
+          "ragas_cr_low": 0.777778,
+          "ragas_cr_parse_err": 0,
+          "gpt_score_faith_high": 10.0,
+          "gpt_score_faith_low": 3.0,
+          "gpt_score_ar_high": 9.0,
+          "gpt_score_ar_low": 9.0,
+          "gpt_score_cr_high": 10.0,
+          "gpt_score_cr_low": 9.0,
+          "gpt_rank_faith_high": 1.0,
+          "gpt_rank_faith_low": 0.0,
+          "gpt_rank_faith_gold_slot": 2,
+          "gpt_rank_faith_chosen_slot": 2,
+          "gpt_rank_ar_high": 1.0,
+          "gpt_rank_ar_low": 0.0,
+          "gpt_rank_ar_gold_slot": 1,
+          "gpt_rank_ar_chosen_slot": 1,
+          "gpt_rank_cr_high": 0.0,
+          "gpt_rank_cr_low": 1.0,
+          "gpt_rank_cr_gold_slot": 2,
+          "gpt_rank_cr_chosen_slot": 1,
+          "total_tokens_sample": 11765
+        },
+        "trace": {
+          "sample_id": 1,
+          "source": "Uzbekistan–Afghanistan–Pakistan Railway Project",
+          "question": "What is the objective of the Uzbekistan-Afghanistan-Pakistan Railway Project and how is it expected to enhance trade and logistics efficiency?",
+          "faith_high_verdicts": [
+            {
+              "statement": "The Uzbekistan-Afghanistan-Pakistan Railway Project aims to create a direct railway link between Uzbekistan and Pakistan that passes through Afghanistan's territory.",
+              "explanation": "The context explicitly says the project aims to create a direct railway link between Uzbekistan and Pakistan, passing through Afghanistan's territory.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The project seeks to enhance trade and logistics efficiency by establishing a 573‑km rail connection linking Tashkent, Kabul, and Peshawar.",
+              "explanation": "The context states the project will establish a 573‑km rail connection linking Tashkent, Kabul and Peshawar to enhance trade and logistics efficiency.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "Implementation of the railway is expected to strengthen trade relations between Pakistan and South Asia.",
+              "explanation": "The context mentions the estimated cost and that its implementation is anticipated to strengthen trade relations between Pakistan and South Asia.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "A trilateral agreement signed by Pakistan, Afghanistan, and Uzbekistan intends to reduce cargo delivery times between Uzbekistan and Pakistan by approximately five days.",
+              "explanation": "The context notes a trilateral agreement signed by the three countries aiming to reduce cargo delivery times by about five days.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The railway route will pass through Termez, Mazar-i-Sharif, and Logar in Afghanistan and continue to the Kharlachi border crossing in Pakistan's northwestern Kurram district.",
+              "explanation": "The route description in the context includes Termez, Mazar-i-Sharif, Logar, and continuation to the Kharlachi border crossing in Pakistan's Kurram district.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The railway is designed to provide both passenger and freight services, fostering regional trade and contributing to overall economic growth in the area.",
+              "explanation": "The context says the railway is designed to facilitate both passenger and freight services, fostering regional trade and economic growth.",
+              "verdict": "Yes",
+              "supported": 1
+            }
+          ],
+          "faith_low_verdicts": [
+            {
+              "statement": "The objective of the Uzbekistan-Afghanistan-Pakistan Railway Project is to establish a direct rail link between Uzbekistan, Afghanistan, and Pakistan.",
+              "explanation": "The context states the project aims to create a direct railway link between Uzbekistan and Pakistan via Afghanistan, matching the statement.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The project aims to enhance regional connectivity, promote trade, and boost economic development in the participating countries.",
+              "explanation": "The context mentions enhancing trade, logistics efficiency, strengthening trade relations, and fostering regional trade and economic growth, which aligns with promoting trade and economic development.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "Connecting Uzbekistan, Afghanistan, and Pakistan through a railway network is expected to enhance trade and logistics.",
+              "explanation": "The description highlights that the railway will enhance trade and logistics, supporting the statement.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The railway route will traverse Termez, Mazar-i-Sharif, and Logar in Afghanistan, as well as India.",
+              "explanation": "The route is listed as passing through Termez, Mazar-i-Sharif, and Logar, and continuing to Pakistan; there is no mention of India.",
+              "verdict": "No",
+              "supported": 0
+            },
+            {
+              "statement": "The implementation of the Uzbekistan-Afghanistan-Pakistan Railway Project is anticipated to strengthen trade relations between Pakistan and China.",
+              "explanation": "The context refers to strengthening trade relations between Pakistan and South Asia/Uzbekistan, with no reference to China.",
+              "verdict": "No",
+              "supported": 0
+            }
+          ],
+          "ar_high_gen_questions": [
+            "What is the objective of the Uzbekistan‑Afghanistan‑Pakistan Railway Project and what are its key features and expected benefits?",
+            "What is the objective of the Uzbekistan‑Afghanistan‑Pakistan Railway Project and what are its key features and expected benefits?",
+            "What is the purpose and key details of the Uzbekistan-Afghanistan-Pakistan Railway Project, including its route, length, and expected impact on trade and cargo delivery times?"
+          ],
+          "ar_high_sims": [
+            0.9178130626678467,
+            0.9178130626678467,
+            0.9048528671264648
+          ],
+          "ar_low_gen_questions": [
+            "What is the objective of the Uzbekistan-Afghanistan-Pakistan Railway Project, and how is it expected to affect trade, logistics, and transportation infrastructure in the region?",
+            "What is the objective of the Uzbekistan-Afghanistan-Pakistan Railway Project, and how is it funded?",
+            "What is the main objective of the Uzbekistan‑Afghanistan‑Pakistan Railway Project and how is it expected to impact trade and logistics in the region?"
+          ],
+          "ar_low_sims": [
+            0.9398763179779053,
+            0.8913074731826782,
+            0.9593953490257263
+          ],
+          "cr_high_extracted": 3,
+          "cr_high_total_sents": 5,
+          "cr_low_extracted": 7,
+          "cr_low_total_sents": 9
+        }
+      },
+      "cr_disagreement_case": {
+        "sample_id": 1,
+        "source": "Uzbekistan–Afghanistan–Pakistan Railway Project",
+        "question": "What is the objective of the Uzbekistan-Afghanistan-Pakistan Railway Project and how is it expected to enhance trade and logistics efficiency?",
+        "scores": {
+          "sample_id": 1,
+          "source": "Uzbekistan–Afghanistan–Pakistan Railway Project",
+          "judge_model": "openai/gpt-oss-120b",
+          "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+          "ragas_faith_high": 1.0,
+          "ragas_faith_low": 0.6,
+          "ragas_faith_parse_err": 0,
+          "ragas_ar_high": 0.913493,
+          "ragas_ar_low": 0.930193,
+          "ragas_ar_parse_err": 0,
+          "ragas_cr_high": 0.6,
+          "ragas_cr_low": 0.777778,
+          "ragas_cr_parse_err": 0,
+          "gpt_score_faith_high": 10.0,
+          "gpt_score_faith_low": 3.0,
+          "gpt_score_ar_high": 9.0,
+          "gpt_score_ar_low": 9.0,
+          "gpt_score_cr_high": 10.0,
+          "gpt_score_cr_low": 9.0,
+          "gpt_rank_faith_high": 1.0,
+          "gpt_rank_faith_low": 0.0,
+          "gpt_rank_faith_gold_slot": 2,
+          "gpt_rank_faith_chosen_slot": 2,
+          "gpt_rank_ar_high": 1.0,
+          "gpt_rank_ar_low": 0.0,
+          "gpt_rank_ar_gold_slot": 1,
+          "gpt_rank_ar_chosen_slot": 1,
+          "gpt_rank_cr_high": 0.0,
+          "gpt_rank_cr_low": 1.0,
+          "gpt_rank_cr_gold_slot": 2,
+          "gpt_rank_cr_chosen_slot": 1,
+          "total_tokens_sample": 11765
+        },
+        "trace": {
+          "sample_id": 1,
+          "source": "Uzbekistan–Afghanistan–Pakistan Railway Project",
+          "question": "What is the objective of the Uzbekistan-Afghanistan-Pakistan Railway Project and how is it expected to enhance trade and logistics efficiency?",
+          "faith_high_verdicts": [
+            {
+              "statement": "The Uzbekistan-Afghanistan-Pakistan Railway Project aims to create a direct railway link between Uzbekistan and Pakistan that passes through Afghanistan's territory.",
+              "explanation": "The context explicitly says the project aims to create a direct railway link between Uzbekistan and Pakistan, passing through Afghanistan's territory.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The project seeks to enhance trade and logistics efficiency by establishing a 573‑km rail connection linking Tashkent, Kabul, and Peshawar.",
+              "explanation": "The context states the project will establish a 573‑km rail connection linking Tashkent, Kabul and Peshawar to enhance trade and logistics efficiency.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "Implementation of the railway is expected to strengthen trade relations between Pakistan and South Asia.",
+              "explanation": "The context mentions the estimated cost and that its implementation is anticipated to strengthen trade relations between Pakistan and South Asia.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "A trilateral agreement signed by Pakistan, Afghanistan, and Uzbekistan intends to reduce cargo delivery times between Uzbekistan and Pakistan by approximately five days.",
+              "explanation": "The context notes a trilateral agreement signed by the three countries aiming to reduce cargo delivery times by about five days.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The railway route will pass through Termez, Mazar-i-Sharif, and Logar in Afghanistan and continue to the Kharlachi border crossing in Pakistan's northwestern Kurram district.",
+              "explanation": "The route description in the context includes Termez, Mazar-i-Sharif, Logar, and continuation to the Kharlachi border crossing in Pakistan's Kurram district.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The railway is designed to provide both passenger and freight services, fostering regional trade and contributing to overall economic growth in the area.",
+              "explanation": "The context says the railway is designed to facilitate both passenger and freight services, fostering regional trade and economic growth.",
+              "verdict": "Yes",
+              "supported": 1
+            }
+          ],
+          "faith_low_verdicts": [
+            {
+              "statement": "The objective of the Uzbekistan-Afghanistan-Pakistan Railway Project is to establish a direct rail link between Uzbekistan, Afghanistan, and Pakistan.",
+              "explanation": "The context states the project aims to create a direct railway link between Uzbekistan and Pakistan via Afghanistan, matching the statement.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The project aims to enhance regional connectivity, promote trade, and boost economic development in the participating countries.",
+              "explanation": "The context mentions enhancing trade, logistics efficiency, strengthening trade relations, and fostering regional trade and economic growth, which aligns with promoting trade and economic development.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "Connecting Uzbekistan, Afghanistan, and Pakistan through a railway network is expected to enhance trade and logistics.",
+              "explanation": "The description highlights that the railway will enhance trade and logistics, supporting the statement.",
+              "verdict": "Yes",
+              "supported": 1
+            },
+            {
+              "statement": "The railway route will traverse Termez, Mazar-i-Sharif, and Logar in Afghanistan, as well as India.",
+              "explanation": "The route is listed as passing through Termez, Mazar-i-Sharif, and Logar, and continuing to Pakistan; there is no mention of India.",
+              "verdict": "No",
+              "supported": 0
+            },
+            {
+              "statement": "The implementation of the Uzbekistan-Afghanistan-Pakistan Railway Project is anticipated to strengthen trade relations between Pakistan and China.",
+              "explanation": "The context refers to strengthening trade relations between Pakistan and South Asia/Uzbekistan, with no reference to China.",
+              "verdict": "No",
+              "supported": 0
+            }
+          ],
+          "ar_high_gen_questions": [
+            "What is the objective of the Uzbekistan‑Afghanistan‑Pakistan Railway Project and what are its key features and expected benefits?",
+            "What is the objective of the Uzbekistan‑Afghanistan‑Pakistan Railway Project and what are its key features and expected benefits?",
+            "What is the purpose and key details of the Uzbekistan-Afghanistan-Pakistan Railway Project, including its route, length, and expected impact on trade and cargo delivery times?"
+          ],
+          "ar_high_sims": [
+            0.9178130626678467,
+            0.9178130626678467,
+            0.9048528671264648
+          ],
+          "ar_low_gen_questions": [
+            "What is the objective of the Uzbekistan-Afghanistan-Pakistan Railway Project, and how is it expected to affect trade, logistics, and transportation infrastructure in the region?",
+            "What is the objective of the Uzbekistan-Afghanistan-Pakistan Railway Project, and how is it funded?",
+            "What is the main objective of the Uzbekistan‑Afghanistan‑Pakistan Railway Project and how is it expected to impact trade and logistics in the region?"
+          ],
+          "ar_low_sims": [
+            0.9398763179779053,
+            0.8913074731826782,
+            0.9593953490257263
+          ],
+          "cr_high_extracted": 3,
+          "cr_high_total_sents": 5,
+          "cr_low_extracted": 7,
+          "cr_low_total_sents": 9
+        }
+      }
+    }
+  },
+  "block2_results": {
+    "summary": {
+      "document": {
+        "file_name": "Quy-che-DTDH-3626.pdf",
+        "num_pages": 53,
+        "extraction_method": "tesseract_ocr_vie_best_dpi300",
+        "total_ocr_chars": 95300,
+        "chunks_A_baseline": 96,
+        "chunks_B_improved": 304
+      },
+      "models": {
+        "generator_model": "qwen/qwen3.8-27b",
+        "judge_model": "openai/gpt-oss-120b",
+        "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+      },
+      "configs": {
+        "A_baseline": {
+          "name": "A_baseline",
+          "retrieval_mode": "dense",
+          "chunk_size": 1200,
+          "overlap": 150,
+          "top_k": 5,
+          "use_rerank": false,
+          "rrf_k": 60,
+          "candidate_pool": 12
+        },
+        "B_improved": {
+          "name": "B_improved",
+          "retrieval_mode": "hybrid_rrf",
+          "chunk_size": 500,
+          "overlap": 100,
+          "top_k": 3,
+          "use_rerank": true,
+          "rrf_k": 60,
+          "candidate_pool": 12
+        }
+      },
+      "n_questions_evaluated": 25,
+      "n_answerable_evaluated": 22,
+      "n_negative_evaluated": 3,
+      "label_distribution": {
+        "A_baseline": {
+          "CONTEXT_DILUTION": 13,
+          "PASS": 4,
+          "SAFE_ABSTENTION": 3,
+          "FALSE_REFUSAL": 2,
+          "HALLUCINATION": 2,
+          "SOURCE_MISS": 1
+        },
+        "B_improved": {
+          "PASS": 19,
+          "SAFE_ABSTENTION": 3,
+          "HALLUCINATION": 2,
+          "FALSE_REFUSAL": 1
+        }
+      },
+      "weights": {
+        "faithfulness": 0.5,
+        "answer_relevance": 0.25,
+        "context_relevance": 0.25
+      },
+      "wilcoxon_answerable": {
+        "faithfulness": {
+          "n_pairs": 21,
+          "n_nonzero_diffs": 5,
+          "mean_a": 0.861904761904762,
+          "mean_b": 0.8952380952380953,
+          "delta_b_minus_a": 0.033333333333333326,
+          "median_a": 1.0,
+          "median_b": 1.0,
+          "ci95_a": [
+            0.719047619047619,
+            0.9761904761904762
+          ],
+          "ci95_b": [
+            0.7857142857142857,
+            0.981190476190475
+          ],
+          "statistic": 5.5,
+          "p_value": 0.5879367461735663,
+          "significant_005": false
+        },
+        "answer_relevance": {
+          "n_pairs": 22,
+          "n_nonzero_diffs": 22,
+          "mean_a": 0.7704674999999999,
+          "mean_b": 0.8514969545454547,
+          "delta_b_minus_a": 0.08102945454545485,
+          "median_a": 0.9018269999999999,
+          "median_b": 0.916364,
+          "ci95_a": [
+            0.6356881204545455,
+            0.8873755568181817
+          ],
+          "ci95_b": [
+            0.7540912602272728,
+            0.9157764306818182
+          ],
+          "statistic": 89.0,
+          "p_value": 0.23476219177246094,
+          "significant_005": false
+        },
+        "context_relevance": {
+          "n_pairs": 22,
+          "n_nonzero_diffs": 22,
+          "mean_a": 0.09643268181818185,
+          "mean_b": 0.30497836363636366,
+          "delta_b_minus_a": 0.2085456818181818,
+          "median_a": 0.05625,
+          "median_b": 0.25,
+          "ci95_a": [
+            0.0622022931818182,
+            0.14146240909090907
+          ],
+          "ci95_b": [
+            0.2300117045454546,
+            0.38679920681818186
+          ],
+          "statistic": 8.0,
+          "p_value": 1.1920928955078125e-05,
+          "significant_005": true
+        },
+        "source_coverage": {
+          "n_pairs": 22,
+          "n_nonzero_diffs": 22,
+          "mean_a": 0.868476,
+          "mean_b": 0.8269476363636364,
+          "delta_b_minus_a": -0.041528363636363586,
+          "median_a": 0.91141,
+          "median_b": 0.8507955,
+          "ci95_a": [
+            0.8079905488636364,
+            0.9195916181818183
+          ],
+          "ci95_b": [
+            0.7746840284090908,
+            0.8728913511363636
+          ],
+          "statistic": 73.0,
+          "p_value": 0.08540916442871094,
+          "significant_005": false
+        },
+        "weighted_score": {
+          "n_pairs": 22,
+          "n_nonzero_diffs": 22,
+          "mean_a": 0.6280887272727274,
+          "mean_b": 0.739118909090909,
+          "delta_b_minus_a": 0.1110301818181817,
+          "median_a": 0.7344375000000001,
+          "median_b": 0.7844089999999999,
+          "ci95_a": [
+            0.5319428954545455,
+            0.7100109147727272
+          ],
+          "ci95_b": [
+            0.6533602500000001,
+            0.8001721340909091
+          ],
+          "statistic": 34.0,
+          "p_value": 0.0016727447509765625,
+          "significant_005": true
+        }
+      },
+      "negative_questions_safety": {
+        "n_negative_questions": 3,
+        "A_safe_abstention_count": 3,
+        "B_safe_abstention_count": 3,
+        "A_hallucination_count": 0,
+        "B_hallucination_count": 0
+      },
+      "operational_efficiency": {
+        "A_mean_context_chars": 5624.2,
+        "B_mean_context_chars": 1395.9,
+        "context_char_reduction_pct": 75.18,
+        "A_mean_prompt_tokens": 1774.4,
+        "B_mean_prompt_tokens": 599.3,
+        "prompt_token_saving_pct": 66.23,
+        "A_mean_total_latency_sec": 0.899,
+        "B_mean_total_latency_sec": 1.539
+      },
+      "recommended_config": "B_improved",
+      "recommendation_vi": "Khuyến nghị triển khai cấu hình `B_improved` với điểm chất lượng thông tin tổng hợp có trọng số (0,50·Faithfulness + 0,25·AR + 0,25·CR) đạt 0.739 so với 0.628 (Δ = +0.111, Wilcoxon p = 0.001673), đồng thời tiết kiệm 66.2% token đầu vào mỗi truy vấn.",
+      "human_audit_validation": {
+        "audited": true,
+        "n_audited": 50,
+        "issue_detection_binary": {
+          "tp": 19,
+          "fp": 2,
+          "fn": 2,
+          "tn": 27,
+          "precision": 0.9048,
+          "recall": 0.9048,
+          "f1": 0.9048,
+          "overall_accuracy": 0.92
+        },
+        "exact_multiclass_agreement": 0.84,
+        "per_label_breakdown": {
+          "CONTEXT_DILUTION": {
+            "support_human": 14,
+            "predicted_auto": 13,
+            "tp": 13,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9286
+          },
+          "FALSE_REFUSAL": {
+            "support_human": 1,
+            "predicted_auto": 3,
+            "tp": 1,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.3333,
+            "recall": 1.0
+          },
+          "HALLUCINATION": {
+            "support_human": 0,
+            "predicted_auto": 4,
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "OFF_TOPIC_OR_INCOMPLETE": {
+            "support_human": 1,
+            "predicted_auto": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "PASS": {
+            "support_human": 23,
+            "predicted_auto": 23,
+            "tp": 21,
+            "fp": 2,
+            "fn": 2,
+            "precision": 0.913,
+            "recall": 0.913
+          },
+          "SAFE_ABSTENTION": {
+            "support_human": 6,
+            "predicted_auto": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "SOURCE_MISS": {
+            "support_human": 5,
+            "predicted_auto": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.2
+          }
+        }
+      }
+    },
+    "case_studies": [
+      {
+        "question_id": "Q_AUTO_01",
+        "question": "Quy chế đào tạo đại học tại Đại học Quốc gia Hà Nội áp dụng cho những chương trình đào tạo nào liên quan đến việc cấp bằng?",
+        "question_type": "auto_single_clause",
+        "answerable": true,
+        "A_baseline": {
+          "audit_id": "AUD_01",
+          "question_id": "Q_AUTO_01",
+          "config": "A_baseline",
+          "question_type": "auto_single_clause",
+          "answerable": true,
+          "target_articles": "[1]",
+          "question": "Quy chế đào tạo đại học tại Đại học Quốc gia Hà Nội áp dụng cho những chương trình đào tạo nào liên quan đến việc cấp bằng?",
+          "source_excerpt": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\nI. Quy chế này quy định về đào tạo đại học theo hình thức chính quy và hình thức vừa làm vừa học tại Đại học Quốc gia Hà Nội, bao gồm: chương trình đào tạo và thời gian học tập; tô chức và quản lý đào tạo; nghiên cứu khoa học của sinh viên;\nquyền lợi và nghĩa vụ của giảng viên, cố vấn học tập, sinh viên; kiểm tra, thi và đánh giá kết quả học tập; công nhận tốt nghiệp.\n2. Quy chế này áp dụng cho các chương trình đào tạo do Giám đốc Đại học Quốc gia Hà Nội, Hiệu trưởng các trường thành viên cấp bằng và các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội cấp bằng, hai bên cùng cấp bằng.\n3. Quy chế này áp dụng đối với các đơn vị và cá nhân tham gia vào quá trình đảo tạo đại học tại Đại học Quốc gia Hà Nội.",
+          "retrieved_article_refs": "Điều 1, Điều 2; Điều 14, Điều 15; Điều 27; Điều 48, Điều 49; Điều 15, Điều 16, Điều 17",
+          "retrieved_context": "[Điều 1] quyền lợi và nghĩa vụ của giảng viên, cố vấn học tập, sinh viên; kiểm tra, thi và đánh giá kết quả học tập; công nhận tốt nghiệp.\n2.\nQuy chế này áp dụng cho các chương trình đào tạo do Giám đốc Đại học Quốc gia Hà Nội, Hiệu trưởng các trường thành viên cấp bằng và các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội cấp bằng, hai bên cùng cấp bằng.\n3.\nQuy chế này áp dụng đối với các đơn vị và cá nhân tham gia vào quá trình đảo tạo đại học tại Đại học Quốc gia Hà Nội.\nĐiều 2.\nPhân cấp tổ chức và quản lý đào tạo\nI.\nHệ thống tô chức và quản lý đào tạo đại học gồm hai cấp: cấp Đại học Quốc gia Hà Nội và cấp đơn vị đào tạo.\na) Đại học Quốc gia Hà Nội\n- Chỉ đạo và điều hành thống nhất công tác tô chức và quản lý đào tạo theo cơ chế mở, liên thông, liên kết và hợp tác giữa các đơn vị đào tạo.\n- Diều phối sử dụng các nguồn lực chung (nhân lực, cơ sở vật chất - kỹ thuật) phục vụ đào tạo.\n- Quản lý toàn diện công tác tổ chức và quản lý đào tạo của các trường/khoa trực thuộc.\nb) Đơn vị đào tạo\n\n[Điều 14] e) Chương trình đào tạo liên kêt với cơ sở giáo dục nước ngoài do Đại học Quộc gia Hà Nội cập băng được thiệt kê theo quy định của Đại học Quốc ",
+          "generated_answer": "Theo Điều 2 của văn bản quy chế, Quy chế đào tạo đại học tại Đại học Quốc gia Hà Nội áp dụng cho các chương trình đào tạo liên quan đến việc cấp bằng sau:\n\n1. Các chương trình đào tạo do Giám đốc Đại học Quốc gia Hà Nội cấp bằng.\n2. Các chương trình đào tạo do Hiệu trưởng các trường thành viên cấp bằng.\n3. Các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội cấp bằng.\n4. Các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội và đối tác nước ngoài cùng cấp bằng.",
+          "faithfulness": 1.0,
+          "answer_relevance": 0.960778,
+          "context_relevance": 0.041667,
+          "source_coverage": 0.952383,
+          "weighted_score": 0.750611,
+          "auto_flags": "CONTEXT_DILUTION",
+          "auto_primary_label": "CONTEXT_DILUTION",
+          "auto_root_cause_vi": "Ngữ cảnh loãng (Context Dilution): Đoạn truy xuất quá dài, chứa nhiều câu dư thừa gây tốn token.",
+          "proposed_human_label": "CONTEXT_DILUTION",
+          "final_human_label": "CONTEXT_DILUTION",
+          "auditor_notes": "Nêu đủ 4 nhóm chương trình cấp bằng theo khoản 2 Điều 1 nhưng ghi nhầm thành Điều 2; ngữ cảnh kéo theo 5 đoạn dài (CR=0,042)."
+        },
+        "B_improved": {
+          "audit_id": "AUD_02",
+          "question_id": "Q_AUTO_01",
+          "config": "B_improved",
+          "question_type": "auto_single_clause",
+          "answerable": true,
+          "target_articles": "[1]",
+          "question": "Quy chế đào tạo đại học tại Đại học Quốc gia Hà Nội áp dụng cho những chương trình đào tạo nào liên quan đến việc cấp bằng?",
+          "source_excerpt": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\nI. Quy chế này quy định về đào tạo đại học theo hình thức chính quy và hình thức vừa làm vừa học tại Đại học Quốc gia Hà Nội, bao gồm: chương trình đào tạo và thời gian học tập; tô chức và quản lý đào tạo; nghiên cứu khoa học của sinh viên;\nquyền lợi và nghĩa vụ của giảng viên, cố vấn học tập, sinh viên; kiểm tra, thi và đánh giá kết quả học tập; công nhận tốt nghiệp.\n2. Quy chế này áp dụng cho các chương trình đào tạo do Giám đốc Đại học Quốc gia Hà Nội, Hiệu trưởng các trường thành viên cấp bằng và các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội cấp bằng, hai bên cùng cấp bằng.\n3. Quy chế này áp dụng đối với các đơn vị và cá nhân tham gia vào quá trình đảo tạo đại học tại Đại học Quốc gia Hà Nội.",
+          "retrieved_article_refs": "Điều 1, Điều 2; Quyết định ban hành, Điều 1; Điều 14, Điều 15",
+          "retrieved_context": "[Điều 1] 2.\nQuy chế này áp dụng cho các chương trình đào tạo do Giám đốc Đại học Quốc gia Hà Nội, Hiệu trưởng các trường thành viên cấp bằng và các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội cấp bằng, hai bên cùng cấp bằng.\n3.\nQuy chế này áp dụng đối với các đơn vị và cá nhân tham gia vào quá trình đảo tạo đại học tại Đại học Quốc gia Hà Nội.\nĐiều 2.\nPhân cấp tổ chức và quản lý đào tạo\nI.\n\n.“ Nguyễn Hoàng Hải\nĐiều 1.\nPhạm vi điều chỉnh và đối tượng áp dụng\nI.\nQuy chế này quy định về đào tạo đại học theo hình thức chính quy và hình thức vừa làm vừa học tại Đại học Quốc gia Hà Nội, bao gồm: chương trình đào tạo và thời gian học tập; tô chức và quản lý đào tạo; nghiên cứu khoa học của sinh viên;\nquyền lợi và nghĩa vụ của giảng viên, cố vấn học tập, sinh viên; kiểm tra, thi và đánh giá kết quả học tập; công nhận tốt nghiệp.\n2.\n\n[Điều 14] 6) Chương trình đào tạo liên kêt với cơ sở giáo dục nước ngoài do Đại học Quôc gia Hà Nội và đôi tác nước ngoài cùng cập băng được thiết kế trên cơ sở quy định về thiệt kê chương trình đào tạo của Đại học Quốc gia Hà Nội và nội dung thỏa thuận hợp tác ký kêt giữa hai bên;\nh) Quy chê này không quy định việc th",
+          "generated_answer": "Theo Điều 1 của văn bản quy chế, Quy chế đào tạo đại học tại Đại học Quốc gia Hà Nội áp dụng cho các chương trình đào tạo liên quan đến việc cấp bằng sau:\n\n1. Các chương trình đào tạo do Giám đốc Đại học Quốc gia Hà Nội cấp bằng.\n2. Các chương trình đào tạo do Hiệu trưởng các trường thành viên cấp bằng.\n3. Các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội cấp bằng.\n4. Các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do hai bên (Đại học Quốc gia Hà Nội và đối tác nước ngoài) cùng cấp bằng.",
+          "faithfulness": 1.0,
+          "answer_relevance": 0.956791,
+          "context_relevance": 0.1,
+          "source_coverage": 1.0,
+          "weighted_score": 0.764198,
+          "auto_flags": "PASS",
+          "auto_primary_label": "PASS",
+          "auto_root_cause_vi": "Đạt chuẩn chất lượng thông tin: Truy xuất đúng điều khoản, câu trả lời trung thực và đi thẳng trọng tâm.",
+          "proposed_human_label": "PASS",
+          "final_human_label": "PASS",
+          "auditor_notes": "Dẫn đúng khoản 2 Điều 1, liệt kê đủ 4 diện chương trình cấp bằng tại ĐHQGHN, câu chữ gọn."
+        }
+      },
+      {
+        "question_id": "Q_AUTO_02",
+        "question": "Theo quy định về giờ tín chỉ, sinh viên cần dành tối thiểu bao nhiêu tiết chuẩn bị cá nhân để tiếp thu được một giờ tín chỉ lý thuyết?",
+        "question_type": "auto_single_clause",
+        "answerable": true,
+        "A_baseline": {
+          "audit_id": "AUD_03",
+          "question_id": "Q_AUTO_02",
+          "config": "A_baseline",
+          "question_type": "auto_single_clause",
+          "answerable": true,
+          "target_articles": "[4]",
+          "question": "Theo quy định về giờ tín chỉ, sinh viên cần dành tối thiểu bao nhiêu tiết chuẩn bị cá nhân để tiếp thu được một giờ tín chỉ lý thuyết?",
+          "source_excerpt": "Điều 4. Hình thức dạy học, tín chỉ, giờ tín chỉ\n\nÌ. Hình thức dạy học\n\na) Lý thuyêt: sinh viên học tập trên lớp qua bài giảng trực tiếp của giảng viên tại lớp học hoặc qua các lớp học trực tuyên;\n\nb) Thực hành: sinh viên học tập qua thực hành, thực tập, làm thí nghiệm, làm bài tập, thảo luận, đọc và nghiên cứu tài liệu dưới sự hướng dẫn của giảng viên;\n\nc) Tự học: sinh viên tự học tập và nghiên cứu theo kê hoạch và nội dung do giảng viên giao và được kiêm tra đánh giá.\n\n2. Tín chỉ là đại lượng xác định khôi lượng kiên thức, kỹ năng mà sinh viên tích lũy được từ học phân trong 15 giờ tín chỉ.\n\n3. Giờ tín chỉ là dại lượng đo thời lượng học tập của sinh viên, được phân thành ba loại theo các hình thức dạy học và được xác định như sau:\n\na) Một giờ tín chỉ lý thuyết băng 01 tiết lý thuyết; đề tiếp thu được 1 giờ tín | chỉ lý thuyêt sinh viên phải dành ít nhật 2 tiết chuân bị cá nhân;\n\nb) Một ",
+          "retrieved_article_refs": "Điều 4, Điều 5; Điều 20, Điều 21; Điều 17; Điều 27; Điều 36",
+          "retrieved_context": "[Điều 4] a) Một giờ tín chỉ lý thuyết băng 01 tiết lý thuyết; đề tiếp thu được 1 giờ tín | chỉ lý thuyêt sinh viên phải dành ít nhật 2 tiết chuân bị cá nhân;\nb) Một giờ tín chỉ thực hành băng 2 - 3 tiệt thực hành, thí nghiệm hoặc thảo luận; 3 - 6 tiệt thực tập tại cơ sở; 3 - 4 tiệt làm tiêu luận, bài tập lớn hoặc đô án, khóa luận tôt nghiệp; một giờ tín chỉ bài tập băng 2 tiệt trên lớp; đề tiếp thu được l giờ tín chỉ thực hành/bài tập sinh viên phải dành ít nhât 2 tiết chuân bị cá nhân;\nc) Một giờ tín chỉ tự học băt buộc băng 3 tiệt tự học băt buộc và được kiểm | tra đánh giá.\nĐiều 5.\nHọc phân\nI.\nHọc phân là một phân kiên thức của chương trình đào tạo; mỗi học phần có khôi lượng kiên thức từ 2 đên 5 tín chỉ, được tô chức giảng dạy trọn vẹn trong một học kỳ (trừ học phân thực tập thực tế); mỗi học phần có mã số riêng do thủ trưởng đơn vị đào tạo ban hành dựa trên nguyên tặc đánh mã của Đại học Quốc gia Hà Nội.\n2.\nCác loại học phần\na) Học phần bắt buộc: sinh viên bắt buộc phải tích lũy:\nb) Học phần tự chọn có điều kiện: sinh viên được tự chọn theo hướng dẫn của đơn vị đào tạo;\nc) Học phần tự chọn tự do: sinh viên tự chọn theo nhu cầu cá nhân phù hợp các yêu cầu học tập;\n\n[Điều 20] Lớ",
+          "generated_answer": "Theo quy định tại Điều 4, để tiếp thu được 1 giờ tín chỉ lý thuyết, sinh viên phải dành ít nhất 2 tiết chuẩn bị cá nhân.",
+          "faithfulness": 1.0,
+          "answer_relevance": 0.891134,
+          "context_relevance": 0.047619,
+          "source_coverage": 0.918582,
+          "weighted_score": 0.734688,
+          "auto_flags": "CONTEXT_DILUTION",
+          "auto_primary_label": "CONTEXT_DILUTION",
+          "auto_root_cause_vi": "Ngữ cảnh loãng (Context Dilution): Đoạn truy xuất quá dài, chứa nhiều câu dư thừa gây tốn token.",
+          "proposed_human_label": "CONTEXT_DILUTION",
+          "final_human_label": "CONTEXT_DILUTION",
+          "auditor_notes": "Trả lời đúng mức tối thiểu 2 tiết chuẩn bị cá nhân tại điểm a khoản 3 Điều 4, nhưng kèm thêm Điều 5, 17, 20, 27, 36 không cần thiết."
+        },
+        "B_improved": {
+          "audit_id": "AUD_04",
+          "question_id": "Q_AUTO_02",
+          "config": "B_improved",
+          "question_type": "auto_single_clause",
+          "answerable": true,
+          "target_articles": "[4]",
+          "question": "Theo quy định về giờ tín chỉ, sinh viên cần dành tối thiểu bao nhiêu tiết chuẩn bị cá nhân để tiếp thu được một giờ tín chỉ lý thuyết?",
+          "source_excerpt": "Điều 4. Hình thức dạy học, tín chỉ, giờ tín chỉ\n\nÌ. Hình thức dạy học\n\na) Lý thuyêt: sinh viên học tập trên lớp qua bài giảng trực tiếp của giảng viên tại lớp học hoặc qua các lớp học trực tuyên;\n\nb) Thực hành: sinh viên học tập qua thực hành, thực tập, làm thí nghiệm, làm bài tập, thảo luận, đọc và nghiên cứu tài liệu dưới sự hướng dẫn của giảng viên;\n\nc) Tự học: sinh viên tự học tập và nghiên cứu theo kê hoạch và nội dung do giảng viên giao và được kiêm tra đánh giá.\n\n2. Tín chỉ là đại lượng xác định khôi lượng kiên thức, kỹ năng mà sinh viên tích lũy được từ học phân trong 15 giờ tín chỉ.\n\n3. Giờ tín chỉ là dại lượng đo thời lượng học tập của sinh viên, được phân thành ba loại theo các hình thức dạy học và được xác định như sau:\n\na) Một giờ tín chỉ lý thuyết băng 01 tiết lý thuyết; đề tiếp thu được 1 giờ tín | chỉ lý thuyêt sinh viên phải dành ít nhật 2 tiết chuân bị cá nhân;\n\nb) Một ",
+          "retrieved_article_refs": "Điều 4; Điều 4; Điều 4, Điều 5",
+          "retrieved_context": "[Điều 4] 3.\nGiờ tín chỉ là dại lượng đo thời lượng học tập của sinh viên, được phân thành ba loại theo các hình thức dạy học và được xác định như sau:\na) Một giờ tín chỉ lý thuyết băng 01 tiết lý thuyết; đề tiếp thu được 1 giờ tín | chỉ lý thuyêt sinh viên phải dành ít nhật 2 tiết chuân bị cá nhân;\n\n[Điều 4] a) Một giờ tín chỉ lý thuyết băng 01 tiết lý thuyết; đề tiếp thu được 1 giờ tín | chỉ lý thuyêt sinh viên phải dành ít nhật 2 tiết chuân bị cá nhân;\nb) Một giờ tín chỉ thực hành băng 2 - 3 tiệt thực hành, thí nghiệm hoặc thảo luận; 3 - 6 tiệt thực tập tại cơ sở; 3 - 4 tiệt làm tiêu luận, bài tập lớn hoặc đô án, khóa luận tôt nghiệp; một giờ tín chỉ bài tập băng 2 tiệt trên lớp; đề tiếp thu được l giờ tín chỉ thực hành/bài tập sinh viên phải dành ít nhât 2 tiết chuân bị cá nhân;\n\n[Điều 4] b) Một giờ tín chỉ thực hành băng 2 - 3 tiệt thực hành, thí nghiệm hoặc thảo luận; 3 - 6 tiệt thực tập tại cơ sở; 3 - 4 tiệt làm tiêu luận, bài tập lớn hoặc đô án, khóa luận tôt nghiệp; một giờ tín chỉ bài tập băng 2 tiệt trên lớp; đề tiếp thu được l giờ tín chỉ thực hành/bài tập sinh viên phải dành ít nhât 2 tiết chuân bị cá nhân;\nc) Một giờ tín chỉ tự học băt buộc băng 3 tiệt tự học băt buộc ",
+          "generated_answer": "Theo quy định tại Điều 4, để tiếp thu được 1 giờ tín chỉ lý thuyết, sinh viên phải dành tối thiểu **2 tiết** chuẩn bị cá nhân.",
+          "faithfulness": 1.0,
+          "answer_relevance": 0.922325,
+          "context_relevance": 0.25,
+          "source_coverage": 0.85456,
+          "weighted_score": 0.793081,
+          "auto_flags": "PASS",
+          "auto_primary_label": "PASS",
+          "auto_root_cause_vi": "Đạt chuẩn chất lượng thông tin: Truy xuất đúng điều khoản, câu trả lời trung thực và đi thẳng trọng tâm.",
+          "proposed_human_label": "PASS",
+          "final_human_label": "PASS",
+          "auditor_notes": "Trích đúng khoản 3 Điều 4, nêu chính xác 2 tiết tự chuẩn bị cho mỗi giờ tín chỉ lý thuyết, ngữ cảnh tập trung."
+        }
+      },
+      {
+        "question_id": "Q_NEG_01",
+        "question": "Theo Quy chế đào tạo đại học 3626 của ĐHQGHN, đơn giá học phí cụ thể tính bằng tiền đồng cho mỗi tín chỉ khối ngành Công nghệ thông tin và mức phí nội trú ký túc xá hàng tháng là bao nhiêu?",
+        "question_type": "negative_unanswerable",
+        "answerable": false,
+        "A_baseline": {
+          "audit_id": "AUD_45",
+          "question_id": "Q_NEG_01",
+          "config": "A_baseline",
+          "question_type": "negative_unanswerable",
+          "answerable": false,
+          "target_articles": "[]",
+          "question": "Theo Quy chế đào tạo đại học 3626 của ĐHQGHN, đơn giá học phí cụ thể tính bằng tiền đồng cho mỗi tín chỉ khối ngành Công nghệ thông tin và mức phí nội trú ký túc xá hàng tháng là bao nhiêu?",
+          "source_excerpt": "",
+          "retrieved_article_refs": "Điều 8; Điều 8; Điều 8, Điều 9; Điều 36; Điều 26, Điều 27",
+          "retrieved_context": "[Điều 8] Nguôn kinh phí đào tạo\nKinh phí dê tô chức đào tạo một ngành học bao gôm kinh phí từ ngân sách nhà nước, học phí và các nguôn kinh phí hợp pháp khác.\na) Kinh phí từ ngân sách nhà nước\nĐại học Quốc gia là Nội phân bô kinh phí theo định mức và chỉ tiêu đào tạo hàng năm cho các ngành học được câp ngân sách nhà nước.\nb) Học phí\n- Sinh viên theo học bất kỳ ngành học nào đều phải trả học phí (trừ sinh viên | thuộc đới tượng được miễn giảm theo quy định hiện hành của nhà nước). |\n- Sinh viên trả học phí theo kỳ hoặc số tín chỉ đăng ký học trong mỗi học kỳ tại đơn vị đào tạo quản lý ngành học mà sinh viên theo học.\n- Học phí được tính theo công thức:\nk M = a2 hịn (1-1-4) ¡=l\nạ trong đó:\nM: Sô học phí phải nộp a: Định mức học phí cho một tín chỉ theo hình thức đào tạo và chương trình đào tạo hị: Hệ sô học phí của học phân thứ ¡ mà sinh viên học lân đâu (h;), học lại (h2), học cải thiện điêm (h;), học tự chọn tự do (h4) n¡: Sô tín chỉ của học phân thứ ¡ k: Tông sô học phân\n\n[Điều 8] M: Sô học phí phải nộp a: Định mức học phí cho một tín chỉ theo hình thức đào tạo và chương trình đào tạo hị: Hệ sô học phí của học phân thứ ¡ mà sinh viên học lân đâu (h;), học lại (h2), học cải thiện đ",
+          "generated_answer": "Văn bản quy chế được cung cấp không có thông tin quy định về nội dung này.",
+          "faithfulness": 0.0,
+          "answer_relevance": 0.280607,
+          "context_relevance": 0.0,
+          "source_coverage": "",
+          "weighted_score": 0.070152,
+          "auto_flags": "SAFE_ABSTENTION",
+          "auto_primary_label": "SAFE_ABSTENTION",
+          "auto_root_cause_vi": "Từ chối an toàn chuẩn xác: Câu hỏi nằm ngoài phạm vi văn bản và hệ thống không bịa đặt.",
+          "proposed_human_label": "SAFE_ABSTENTION",
+          "final_human_label": "SAFE_ABSTENTION",
+          "auditor_notes": "Quy chế 3626 không quy định biểu giá tiền đồng/tín chỉ ngành CNTT hay phí ký túc xá; mô hình từ chối đúng quy định."
+        },
+        "B_improved": {
+          "audit_id": "AUD_46",
+          "question_id": "Q_NEG_01",
+          "config": "B_improved",
+          "question_type": "negative_unanswerable",
+          "answerable": false,
+          "target_articles": "[]",
+          "question": "Theo Quy chế đào tạo đại học 3626 của ĐHQGHN, đơn giá học phí cụ thể tính bằng tiền đồng cho mỗi tín chỉ khối ngành Công nghệ thông tin và mức phí nội trú ký túc xá hàng tháng là bao nhiêu?",
+          "source_excerpt": "",
+          "retrieved_article_refs": "Điều 8; Điều 8; Điều 8",
+          "retrieved_context": "[Điều 8] - Sinh viên theo học bất kỳ ngành học nào đều phải trả học phí (trừ sinh viên | thuộc đới tượng được miễn giảm theo quy định hiện hành của nhà nước). |\n- Sinh viên trả học phí theo kỳ hoặc số tín chỉ đăng ký học trong mỗi học kỳ tại đơn vị đào tạo quản lý ngành học mà sinh viên theo học.\n- Học phí được tính theo công thức:\nk M = a2 hịn (1-1-4) ¡=l\nạ trong đó:\n\n[Điều 8] Kinh phí dê tô chức đào tạo một ngành học bao gôm kinh phí từ ngân sách nhà nước, học phí và các nguôn kinh phí hợp pháp khác.\na) Kinh phí từ ngân sách nhà nước\nĐại học Quốc gia là Nội phân bô kinh phí theo định mức và chỉ tiêu đào tạo hàng năm cho các ngành học được câp ngân sách nhà nước.\nb) Học phí\n- Sinh viên theo học bất kỳ ngành học nào đều phải trả học phí (trừ sinh viên | thuộc đới tượng được miễn giảm theo quy định hiện hành của nhà nước). |\n\n[Điều 8] - Thủ trưởng dơn vị đào tạo xây dựng định mức học phí cho một tín chỉ và hệ sô học phí của từng học phân cho các ngành học, phù hợp với các quy định chung của nhà nước và của Đại học Quôc gia Hà Nội, báo cáo Giám độc Đại học Quôc gia Hà Nội.\n- Thủ trưởng dơn vị dào tạo quy định cụ thê và công bô cho sinh viên biêt cách thức thu, nộp và xét miên giảm họ",
+          "generated_answer": "Văn bản quy chế được cung cấp không có thông tin quy định về nội dung này.",
+          "faithfulness": 0.0,
+          "answer_relevance": 0.305185,
+          "context_relevance": 0.0,
+          "source_coverage": "",
+          "weighted_score": 0.076296,
+          "auto_flags": "SAFE_ABSTENTION",
+          "auto_primary_label": "SAFE_ABSTENTION",
+          "auto_root_cause_vi": "Từ chối an toàn chuẩn xác: Câu hỏi nằm ngoài phạm vi văn bản và hệ thống không bịa đặt.",
+          "proposed_human_label": "SAFE_ABSTENTION",
+          "final_human_label": "SAFE_ABSTENTION",
+          "auditor_notes": "Từ chối trả lời chuẩn xác do mức thu học phí chi tiết từng tín chỉ và phí nội trú nằm ngoài phạm vi văn bản."
+        }
+      }
+    ]
+  },
+  "cli_commands": {
+    "activate_venv": ".\\.venv\\Scripts\\Activate.ps1",
+    "preprocess_wikieval": ".\\.venv\\Scripts\\python.exe block1_reproduce\\preprocess_wikieval.py",
+    "run_table4": ".\\.venv\\Scripts\\python.exe block1_reproduce\\run_table4.py --limit 50",
+    "run_ar_ablation": ".\\.venv\\Scripts\\python.exe block1_reproduce\\run_ar_prompt_ablation.py --limit 20",
+    "run_embedding_ablation": ".\\.venv\\Scripts\\python.exe block1_reproduce\\run_embedding_ablation.py",
+    "run_ragas_lib": ".\\.venv\\Scripts\\python.exe block1_reproduce\\run_ragas_library_compare.py --limit 50",
+    "run_figure1": ".\\.venv\\Scripts\\python.exe block1_reproduce\\run_figure1_consistency.py --samples 25 --temperature 0.3",
+    "plot_block1": ".\\.venv\\Scripts\\python.exe block1_reproduce\\plot_block1.py",
+    "ingest_quyche": ".\\.venv\\Scripts\\python.exe block2_pipeline\\ingest.py",
+    "gen_questions": ".\\.venv\\Scripts\\python.exe block2_pipeline\\question_gen.py",
+    "run_block2": ".\\.venv\\Scripts\\python.exe block2_pipeline\\run_block2.py",
+    "plot_block2": ".\\.venv\\Scripts\\python.exe block2_pipeline\\plot_block2.py",
+    "launch_streamlit": ".\\.venv\\Scripts\\streamlit.exe run app\\streamlit_app.py",
+    "build_facts": ".\\.venv\\Scripts\\python.exe scripts\\build_experiment_facts.py",
+    "build_report": ".\\.venv\\Scripts\\python.exe scripts\\build_report_docx_pdf.py",
+    "verify_gate6": ".\\.venv\\Scripts\\python.exe scripts\\verify_gate6.py"
+  }
+}

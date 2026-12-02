@@ -1,0 +1,32 @@
+{
+  "n_samples_wikieval": 25,
+  "n_evaluated_answers": 50,
+  "total_runs_per_mode": 100,
+  "judge_model": "openai/gpt-oss-120b",
+  "temperature": 0.3,
+  "json_mode": {
+    "valid_n": 48,
+    "pearson_r": 0.9885843385991835,
+    "pearson_p": 1.8281614012262198e-39,
+    "spearman_rho": 0.9844208395022914,
+    "mae": 0.024889104166666665,
+    "rmse": 0.056703224855933015,
+    "exact_match_rate": 0.7708333333333334,
+    "within_005_rate": 0.8125,
+    "parse_error_count": 2,
+    "parse_error_rate": 0.02
+  },
+  "native_mode": {
+    "valid_n": 50,
+    "pearson_r": 0.9788925877893259,
+    "pearson_p": 9.300748575132411e-35,
+    "spearman_rho": 0.9802182896457976,
+    "mae": 0.030484419999999998,
+    "rmse": 0.07692510073272572,
+    "exact_match_rate": 0.76,
+    "within_005_rate": 0.8,
+    "parse_error_count": 1,
+    "parse_error_rate": 0.01
+  },
+  "total_tokens": 333148
+}

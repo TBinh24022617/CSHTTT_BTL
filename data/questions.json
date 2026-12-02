@@ -1,0 +1,313 @@
+{
+  "source_document": "Quy-che-DTDH-3626.pdf",
+  "generator_model": "qwen/qwen3.8-27b",
+  "total_questions": 25,
+  "n_auto_single_clause": 17,
+  "n_realistic_multi_clause": 5,
+  "n_negative_unanswerable": 3,
+  "questions": [
+    {
+      "id": "Q_AUTO_01",
+      "question": "Quy chế đào tạo đại học tại Đại học Quốc gia Hà Nội áp dụng cho những chương trình đào tạo nào liên quan đến việc cấp bằng?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương I - NHỮNG QUY ĐỊNH CHUNG",
+      "target_articles": [
+        1
+      ],
+      "page_start": 2,
+      "source_excerpt": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\nI. Quy chế này quy định về đào tạo đại học theo hình thức chính quy và hình thức vừa làm vừa học tại Đại học Quốc gia Hà Nội, bao gồm: chương trình đào tạo và thời gian học tập; tô chức và quản lý đào tạo; nghiên cứu khoa học của sinh viên;\nquyền lợi và nghĩa vụ của giảng viên, cố vấn học tập, sinh viên; kiểm tra, thi và đánh giá kết quả học tập; công nhận tốt nghiệp.\n2. Quy chế này áp dụng cho các chương trình đào tạo do Giám đốc Đại học Quốc gia Hà Nội, Hiệu trưởng các trường thành viên cấp bằng và các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội cấp bằng, hai bên cùng cấp bằng.\n3. Quy chế này áp dụng đối với các đơn vị và cá nhân tham gia vào quá trình đảo tạo đại học tại Đại học Quốc gia Hà Nội."
+    },
+    {
+      "id": "Q_AUTO_02",
+      "question": "Theo quy định về giờ tín chỉ, sinh viên cần dành tối thiểu bao nhiêu tiết chuẩn bị cá nhân để tiếp thu được một giờ tín chỉ lý thuyết?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương I - NHỮNG QUY ĐỊNH CHUNG",
+      "target_articles": [
+        4
+      ],
+      "page_start": 4,
+      "source_excerpt": "Điều 4. Hình thức dạy học, tín chỉ, giờ tín chỉ\n\nÌ. Hình thức dạy học\n\na) Lý thuyêt: sinh viên học tập trên lớp qua bài giảng trực tiếp của giảng viên tại lớp học hoặc qua các lớp học trực tuyên;\n\nb) Thực hành: sinh viên học tập qua thực hành, thực tập, làm thí nghiệm, làm bài tập, thảo luận, đọc và nghiên cứu tài liệu dưới sự hướng dẫn của giảng viên;\n\nc) Tự học: sinh viên tự học tập và nghiên cứu theo kê hoạch và nội dung do giảng viên giao và được kiêm tra đánh giá.\n\n2. Tín chỉ là đại lượng xác định khôi lượng kiên thức, kỹ năng mà sinh viên tích lũy được từ học phân trong 15 giờ tín chỉ.\n\n3. Giờ tín chỉ là dại lượng đo thời lượng học tập của sinh viên, được phân thành ba loại theo các hình thức dạy học và được xác định như sau:\n\na) Một giờ tín chỉ lý thuyết băng 01 tiết lý thuyết; đề tiếp thu được 1 giờ tín | chỉ lý thuyêt sinh viên phải dành ít nhật 2 tiết chuân bị cá nhân;\n\nb) Một giờ tín chỉ thực hành băng 2 - 3 tiệt thực hành, thí nghiệm hoặc thảo luận; 3 - 6 tiệt thực tập tại cơ sở; 3 - 4 tiệt làm tiêu luận, bài tập lớn hoặc đô án, khóa luận tôt nghiệp; một giờ tín chỉ bài tập băng 2 tiệt trên lớp; đề tiếp thu được l giờ tín chỉ thực hành/bài tập sinh viên phải dành ít nhât 2 tiết chuân bị cá nhân;\n\nc) Một giờ tín chỉ tự học băt buộc băng 3 tiệt tự học băt buộc và được kiểm | tra đánh giá."
+    },
+    {
+      "id": "Q_AUTO_03",
+      "question": "Theo quy định về hình thức đào tạo, những hoạt động nào được phép thực hiện ngoài đơn vị đào tạo đối với cả đào tạo chính quy và đào tạo vừa làm vừa học?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương I - NHỮNG QUY ĐỊNH CHUNG",
+      "target_articles": [
+        7
+      ],
+      "page_start": 7,
+      "source_excerpt": "Điều 7. Hình thức đào tạo\n\n1. Đào tạo chính quy được tô chức đào tạo tập trung liên tục trong toàn khóa học và áp dụng cho các chương trình đào tạo quy định tại điểm a, b,c,d,đ,e, g, | khoản 2, Điều 6 của Quy chê này. Các hoạt động giảng dạy được thực hiện tại đơn vị đào tạo, riêng những hoạt động thực hành, thực tập, trải nghiệm thực tê và giảng dạy trực tuyên có thê thực hiện ngoài đơn vị đào tạo.\n\n2. Đào tạo vừa làm vừa học được tô chức hoạt động giảng dạy linh hoạt trong ngày, trong tuân, trong toàn khóa học và áp dụng cho chương trình đào tạo quy định tại điêm a, khoản 2, Điều 6 của Quy chê này. Các hoạt động giảng dạy được thực hiện tại đơn vị đào tạo hoặc tại đơn vị phôi hợp đào tạo theo quy định liên kêt đào tạo trong nước tại Điêu 10 của Quy chê này, riêng những hoạt động thực hành, thực tập, trải nghiệm thực tê và giảng dạy trực tuyên có thê thực hiện ngoài đơn vị đào tạo, đơn vị phôi hợp dào tạo."
+    },
+    {
+      "id": "Q_AUTO_04",
+      "question": "Từ khóa tuyển sinh năm 2024, chương trình đào tạo dự kiến liên kết phải đáp ứng điều kiện gì về thời gian thực hiện trước đó và tiêu chuẩn chất lượng?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương I - NHỮNG QUY ĐỊNH CHUNG",
+      "target_articles": [
+        10
+      ],
+      "page_start": 9,
+      "source_excerpt": "Điều 10. Liên kết đào tạo trong nước\n\n1. Liên kết đào tạo chỉ thực hiện dồi với hình thức vừa làm vừa học theo quy định tại khoản 22, Điều 1 Luật sửa đồi, bồ sung một sô điều của Luật Giáo dục đại học và theo quy định tại khoản 2, 3, Điều này; không thực hiện việc liên kết đào tạo đôi với các ngành thuộc lĩnh vực sức khỏe có cấp chứng chỉ hành nghê.\n\n2. Các yêu câu tôi thiều đồi với đơn vị chủ trì đào tạo\n\na) Đã được công nhận đạt tiêu chuân chất lượng cơ sở giáo dục đại học bởi tổ chức kiểm định chất lượng giáo dục hợp pháp và còn hiệu lực theo quy định;\n\nb) Chương trình dào tạo dự kiên liên kết đào tạo đã được tô chức thực hiện tối thiều 03 khoá liên tục theo hình thức chính quy; từ khóa tuyên sinh năm 2024 yêu cầu chương trình đào tạo đã được công nhận đạt chuẩn chất lượng theo quy định hiện hành;\n\nc) Bảo đảm đội ngũ giảng viên cơ hữu giảng dạy tối thiểu 70% nội dung, khói lượng chương trình đào tạo; |\n\n|\nd) Đã ban hành quy định về liên kết và đã thẩm định các điều kiện bảo đảm chất lượng của đơn vị phói hợp đào tạo.\n\n3. Các yêu cầu tồi thiểu của đơn vị phối hợp đào tạo\n\na) Đáp ứng các yêu cầu về môi trường sư phạm, cơ sở vật chất, thiết bị, thư viện và cán bộ quản lý theo yêu cầu của chương trình đào tạo;\n\nb) Đã có báo cáo tự đánh giá chất lượng cơ sở giáo dục gửi về cơ quan nhà nước có thầm quyền theo quy định; từ khóa tuyển sinh năm 2024 yêu cầu đã được công nhận đạt tiêu chuân chất lượng cơ sở giáo dục theo quy định hiện hành.\n\n4. Trách nhiệm của các bên tham gia liên kết đào tạo\n\na) Đơn vị chủ trì dào tạo và đơn vị phối hợp đào tạo chịu trách nhiệm ký kết hợp đồng l"
+    },
+    {
+      "id": "Q_AUTO_05",
+      "question": "Theo quy định, chuẩn đầu ra về trình độ ngoại ngữ đối với các chương trình đào tạo tài năng, chất lượng cao và các chương trình liên kết quốc tế phải đạt tương đương bậc mấy theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương II - CHƯƠNG TRÌNH ĐẢO TẠO",
+      "target_articles": [
+        13
+      ],
+      "page_start": 11,
+      "source_excerpt": "Điều 13. Chuẩn đầu ra của chương trình đào tạo\n\n1]. Chuân đầu ra là yêu câu băt buộc khi xây dựng chương trình đào tạo.\nII\nNgoài ra, đôi với các chương trình đào tạo tài năng, chất lượng cao, chuẩn đầu ra phải đáp ứng yêu câu: Có kiên thức cơ bản vững vàng, có khả năng áp dụng kiến thức chuyên sâu và kiên thức thực tê trong lĩnh vực dào tạo đề phân tích, đánh giá, sáng tạo trong nghiên cứu và giải quyêt các công việc phức tạp, có khả năng hội nhập quôc tê; có năng lực và trình độ chuyên môn cao (thể hiện qua kết quả học tập và nghiên cứu khoa học).\n\n2. Chuân đâu ra bao gôm:\n\na) Chuân vê kiên thức;\n\nb) Chuân về kỹ năng:\n\nc) Mức tự chủ và trách nhiệm;\n\nd) Phâm chât đạo đức.\n\n3. Chuân đâu ra về trình độ ngoại ngữ quy định như sau:\n\na) Tương đương trình độ bậc 3 (theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam) theo quy định của Bộ Giáo dục và Đào tạo và của Đại học Quôc gia Hà Nội đối với các chương trình đào tạo chuẩn, ngành chính - ngành phụ, song ngành);\n\nb) Tương đương trình độ bậc 4 (theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam) theo quy dịnh của Bộ Giáo dục và Đào tạo và của Đại học Quôc gia Hà Nội đôi với chương trình đào tạo tài năng, chât lượng cao, chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do Đại học Quốc gia Hà Nội cấp băng và các chương trình đào tạo liên kết với cơ sở giáo dục nước ngoài do đối tác nước ngoài và Đại học Quôc gia Hà Nội cùng cấp băng.\n\n4. Thủ trưởng đơn vị đào tạo chỉ đạo việc xây dựng chuân đầu ra, tổ chức hội thảo rộng rãi lây ý kiên đóng góp của các nhà quản lý, các nhà khoa học, giảng Viên, cơ sở sử dụng người h"
+    },
+    {
+      "id": "Q_AUTO_06",
+      "question": "Thời gian tối đa để sinh viên hoàn thành khóa học được quy định như thế nào so với kế hoạch học tập chuẩn toàn khóa?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO",
+      "target_articles": [
+        17
+      ],
+      "page_start": 15,
+      "source_excerpt": "Điều 17. Khóa học\n\n1. Thời gian của khóa học\n\na) Thời gian thiết kế của khóa học đào tạo chính quy là 8 học kỳ chính đối với đào tạo cử nhân, từ 9 đến 10 học kỳ chính đối với đào tạo kĩ sư, 10 học kỳ chính đối với đào tạo dược sĩ, 12 học kỳ chính đối với đào tạo bác sĩ:\n\nb) Thời gian theo kế hoạch học tập chuẩn toàn khoá đối với hình thức đào tạo vừa làm vừa học dài hơn tối thiểu 20% so với hình thức đào tạo chính quy của cùng chương trình đào tạo;\n\nc) Thời gian thiết kế của khóa học đào tạo văn bằng thứ hai do thủ trưởng đơn vị đào tạo quy định cho từng sinh viên trên cơ sở khói lượng kiến thức đã được tích lũy và kết quả học tập được bảo lưu, nhưng không vượt quá thời gian thiết kế của chương trình đào tạo chính quy tương ứng; |\n\nd) Thời gian tối đa đề sinh viên hoàn thành khoá học không vượt quá 2 làn thời gian theo kế hoạch học tập chuẩn toàn khoá đối với mỗi hình thức đào tạo. Đối với sinh viên học liên thông đã được miễn trừ khối lượng tín chỉ tích lũy, thời gian tối đa để sinh viên hoàn thành khóa học được xác định trên cơ sở thời gian theo kế | hoạch học tập chuân toàn khoá giảm tương ứng với khói lượng được miễn trừ;\n\nđ) Thời gian khóa học đồng thời hai chương trình đào tạo không vượt quá thời gian đào tạo tối đa của chương trình đào tạo thứ nhất.\n\n2. Năm đào tạo\n\nSau mỗi học kỳ, căn cứ vào số tín chỉ tích lũy (không kể các học phần tự chọn tự do, giáo dục thể chất, giáo dục quốc phòng - an ninh và kỹ năng bồ trợ), sinh viên được xếp năm đào tạo như sau:\n\n|\nì Chương trình Chương trình đào Chương trình Năm đào tạo \\ ˆ Ất ky : - đào tạo chuân tạo chât lượng cao đào t"
+    },
+    {
+      "id": "Q_AUTO_07",
+      "question": "Khi sinh viên nghỉ học tạm thời và trở lại học tiếp, thủ trưởng đơn vị đào tạo sẽ quyết định như thế nào nếu lớp khóa học mới có những học phần khác biệt so với chương trình đào tạo mà sinh viên đã theo học trước đó?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO",
+      "target_articles": [
+        20
+      ],
+      "page_start": 17,
+      "source_excerpt": "Điều 20. Tổ chức giảng dạy và học tập\n\nÌ. Lớp khóa học\n\na) Lớp khóa học được tổ chức cho các sinh viên cùng một ngành học trong cùng một khóa học và ôn định từ đầu đến cuối mỗi khóa. Phụ trách lớp khóa học là giáo viên chủ nhiệm. Đại diện lớp khóa học là Ban cán sự lớp.\n\nb) Lớp khóa học được gọi tên theo ngành học và năm nhập học của sinh |\n\nA ; — _ , : Ầ ° ' - |\nviên, có mã hiệu theo quy định cua Đại học Quôc gia Hà Nội. |\n\nc) Sinh viên được phép nghỉ học tạm thời, khi trở lại học tiếp, được bồ trí vào lớp khóa học phù hợp với khối lượng kiến thức đã tích lũy nhưng giữ nguyên mã sinh viên đã được cấp. Trường hợp sinh viên được bồ trí vào lớp khóa học có những học phần trong chương trình đào tạo khác biệt so với chương trình đào tạo mà sinh viên đã theo học trước khi nghỉ học tạm thời, thủ trưởng đơn vị đào tạo\nquyết định cho sinh viên được bảo lưu hoặc phải học bổ sung những học phần tương đương.\nl7\n\n2. Lớp học phần\n\na) Lớp học phần được tổ chức cho sinh viên học cùng một học phần trong cùng một học kỳ. Đơn vị đào tạo phụ trách học phần có trách nhiệm thành lập và quản lý lớp học phần;\n\nb) Tên lớp học phần được gọi theo mã học phần. Một học phần có nhiều lớp học phần, thì tên mỗi lớp sẽ là tên lớp học phần và bồ sung thêm số thứ tự lớp học phần;\n\nc) Thủ trưởng đơn vị đào tạo quy định số lượng sinh viên tôi thiêu và tối đa cho mỗi lớp học phần. Lớp học phần sẽ không được tổ chức nếu số sinh viên đăng ký ít hơn số lượng sinh viên tối thiều đã quy định, khi đó sinh viên phải đăng ký học phần khác nếu chưa đủ khối lượng học tập tối thiểu cho mỗi học kỳ;\n\nd) Thời khóa biêu của "
+    },
+    {
+      "id": "Q_AUTO_08",
+      "question": "Sinh viên cần đáp ứng những điều kiện nào để được rút bớt học phần đã đăng ký sau khi có danh sách lớp chính thức?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO",
+      "target_articles": [
+        23
+      ],
+      "page_start": 22,
+      "source_excerpt": "Điều 23. Rút bớt học phần đã đăng ký\n1. Việc rút bớt học phần áp dụng cho các trường hợp:\na) Theo nhu cầu và khả năng lựa chọn của sinh viên;\nb) Sau khi đã dăng ký học phần, hạng học lực của sinh viên được xác định là phải rút bớt học phần trong giới hạn khối lượng quy định;\nc) Điềm trung bình chung học kỳ dưới 2,00 nhưng chưa thuộc diện bị buộc | thôi học, sinh viên được đăng ký học không quá 18 tín chỉ trong mỗi học kỳ chính.\n2. Việc rút bớt học phần chỉ được chấp nhận trong 2 tuân kể từ đầu học kỳ chính, 1 tuần kể từ đầu học kỳ phụ và được trả lại học phí. Ngoài thời hạn trên, học | phần vẫn được giữ nguyên trong phiếu đăng ký học, nếu sinh viên không học sẽ phải nhận diểm F và không được trả lại học phí.\n3. Điều kiện rút bớt các học phần đã đăng ký (sau khi có danh sách lớp chính thức):\na) Sinh viên phải tự viết đơn gửi Phòng Đào tạo;\nb) Được thủ trưởng đơn vị đào tạo chấp nhận;\nc) Không vi phạm quy định tại khoản 1, Điều 21 của Quy chế này.\nSinh viên chỉ dược phép không lên lớp đối với học phần xin rút bớt sau khi giảng viên phụ trách học phân nhận được giấy báo của Phòng Đào tạo."
+    },
+    {
+      "id": "Q_AUTO_09",
+      "question": "Sinh viên chính quy tại Đại học Quốc gia Hà Nội cần đạt điểm trung bình chung tối thiểu bao nhiêu để đủ điều kiện đăng ký học chương trình đào tạo thứ hai nếu đáp ứng ngưỡng bảo đảm chất lượng đầu vào?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO",
+      "target_articles": [
+        26
+      ],
+      "page_start": 24,
+      "source_excerpt": "Điều 26. Học cùng lúc hai chương trình đào tạo\n\n1. Sinh viên đang học tại các đơn vị đào tạo của Đại học Quốc gia Hà Nội theo hình thức đào tạo chính quy được đăng ký học thêm một chương trình đào tạo thứ hai nếu có đủ các diều kiện:\n\na) Ngành học chính của chương trình đào tạo thứ hai phải khác ngành học chính của chương trình đào tạo thứ nhất;\n\nb) Đã học ít nhât hai học kỳ của chương trình đào tạo thứ nhât; |\n\nc) Điểm trung bình chung tất cả các học phần tính từ đầu khóa học đến thời điểm đăng ký học chương trình đào tạo thứ hai đạt từ 2,5 trở lên và đáp ứng ngưỡng bảo đảm chất lượng dầu vào của chương trình thứ hai trong năm tuyển sinh hoặc điểm trung bình chung tất cả các học phần tính từ đầu khóa học đến thời điểm đăng ký học chương trình dào tạo thứ hai đạt từ 2,0 trở lên và đáp ứng điều kiện trúng | tuyển của chương trình thứ hai trong năm tuyển sinh;\n\n|\n| 24 |\nd) Sinh viên có đơn xin học thêm chương trình đào tạo thứ hai và tra học phí theo quy định của đơn vị đào tạo.\n2. Đơn vị tổ chức chương trình đào tạo thứ hai đề xuất, tổ chức thầm định các học phần cần tích lũy đề hoàn thành chương trình đào tạo thứ hai và công nhận những học phần tương đương của chương trình đào tạo thứ nhất (so với chương trình đào tạo thứ hai). Các trường đại học thành viên báo cáo Đại học Quốc gia Hà Nội cho ý kiến trước khi triển khai chương trình đào tạo thứ hai, các trường/khoa trực thuộc trình Đại học Quốc gia Hà Nội xem xét, phê duyệt.\n3. Căn cứ chỉ tiêu được Giám đốc Đại học Quốc gia Hà Nội giao hàng năm, thủ trưởng đơn vị đào tạo tô chức tuyên sinh cho hình thức học cùng lúc hai chư"
+    },
+    {
+      "id": "Q_AUTO_10",
+      "question": "Sinh viên muốn chuyên về học tại Đại học Quốc gia Hà Nội cần đạt điểm trung bình chung các học phần tính đến thời điểm xét là bao nhiêu và không được thuộc các năm học nào?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO",
+      "target_articles": [
+        29
+      ],
+      "page_start": 29,
+      "source_excerpt": "Điều 29. Chuyên trường\n\nl. Sinh viên được chuyên đi học tại cơ sở giáo dục đại học khác ngoài Đại học Quôc gia Hà Nội khi được sự đông ý của thủ trưởng đơn vị đào tạo. |\n\n2. Sinh viên là người Việt Nam hoặc sinh viên người nước ngoài đang học tại các cơ sở giáo dục đại học ngoài Đại học Quôc gia Hà Nội được chuyền về học tại Dại học Quốc gia Hà Nội nêu có đủ các điều kiện sau:\na) Có nguyện vọng chuyên về học tại Đại học Quôc gia Hà Nội;\nb) Không là sinh viên năm thứ nhât hoặc năm cuôi, có điêm trung bình chung các học phân tính đên thời điệm xét đạt từ 2,50 trở lên;\nc) Sinh viên dạt diêu kiện trúng tuyên của chương trình, ngành đào tạo cùng khóa tuyên sinh tại đơn vị chuyên đên;\n|\nd) Nơi chuyên đên có đủ các điều kiện bảo đảm chât lượng và chưa vượt quá năng lực đào tạo đôi với chương trình, ngành đào tạo theo quy định hiện hành của Bộ Giáo dục và Đào tạo;\n\nđ) Được sự đông ý của hiệu trưởng đơn vị đào tạo xin chuyên đi và đơn vị | đào tạo xin chuyên đên; Đôi với các đơn vị đào tạo trực thuộc phải được sự đông ý của Giám độc Đại học Quốc gia Hà Nội;\n\ne) Có đủ sức khỏe đê học tập;\n\ng) Không thuộc diện bị buộc thôi học, không trong thời gian bị truy cứu trách nhiệm hình sự.\n\n3. Sinh viên là người nước ngoài hoặc sinh viên Việt Nam đang học tại một | cơ sở giáo dục đại học ở nước ngoài có thê được xét đề chuyên về học tại Đại học Quôc gia Hà Nội khi có đủ các điêu kiện quy định tại khoan 2 Điều này và phải có đây đu hô sơ sinh viên (ban chính) khi làm thủ tục chuyên trường.\n\nCác điêu kiện vê trình độ tiêng Việt hoặc ngoại ngữ (là ngôn ngữ học tập trong chương trình đào tạo):\n\na"
+    },
+    {
+      "id": "Q_AUTO_11",
+      "question": "Mức điểm thưởng cụ thể được cộng vào điểm trung bình chung cho sinh viên đạt giải ba trong các cuộc thi nghiên cứu khoa học cấp đơn vị đào tạo là bao nhiêu?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương IV - HOẠT ĐỘNG NGHIÊN CỨU KHOA HỌC CỦA SINH VIÊN",
+      "target_articles": [
+        32
+      ],
+      "page_start": 32,
+      "source_excerpt": "Điều 32. Điểm thướng thành tích nghiên cứu khoa học của sinh viên\nI. Điềm thưởng cho những công trình nghiên cứu khoa học của sinh viên đạt | giải được cộng vào điểm trung bình chung học kỳ, điểm trung bình chung tích lũy đề làm căn cứ xét học bông, xét chuyền tiếp vào học ở bậc sau đại học và các quyền lợi khác, không dùng dê xếp loại học lực hoặc xác định hạng tốt nghiệp.\n2. Mức điểm thưởng được quy định như sau:\na) Đạt giải thưởng cấp Đại học Quốc gia Hà Nội, cấp Bộ Giáo dục và Đào tạo:\nGiải nhất: 0,20 điểm Giai nhì: 0,15 điểm Giải ba: 0,10 điểm Giải khuyến khích: 0,07 điểm\nb) Đạt giải thưởng cấp đơn vị đào tạo: | Giải nhất: 0,10 điểm Giải nhì: 0,07 điểm Giải ba: 0,05 điểm\n\nNếu công trình nghiên cứu khoa học do nhiều sinh viên cùng thực hiện thì điểm thưởng được chia đều cho số sinh viên cùng tham gia. |\n\nĐồi với các sinh viên có công bồ quốc tế, trong nước, băng sở hữu trí tuệ được cộng không quá 0.2 điểm, mức điểm cụ thể do thủ trưởng đơn vị đào tạo quy định bằng văn bản.\n\n3. Nếu sinh viên đạt nhiều giải thưởng nghiên cứu khoa học ở các cấp thì chỉ cộng điểm thưởng một lần ở mức giải cao nhất.\n\n4. Công trình nghiên cứu khoa học được tính như một niên luận hoặc tiểu | luận; được thay cho một học phần tự chọn có điều kiện thuộc khói kiến thức ngành | sẽ được tích lũy vào kết quả học tập chung của học kỳ; được tính đến khi xét học bông, xét học tiếp sau dại học và các quyền lợi khác, nếu có đủ các điều kiện sau: |\n\na) Được Hội đồng cấp khoa đánh giá cho điểm (quy về thang điểm 10) và\nquyết định thay cho học phần nào trong chương trình đào tạo của ngành học; Nếu công trình"
+    },
+    {
+      "id": "Q_AUTO_12",
+      "question": "Sinh viên bị kỷ luật ở mức cảnh cáo do vi phạm quy định trong giờ thi sẽ bị trừ bao nhiêu phần trăm số điểm đạt được của bài thi học phần đó?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương VI - NGHĨA VỤ VÀ QUYÊN LỢI CỦA SINH VIÊN |",
+      "target_articles": [
+        35
+      ],
+      "page_start": 36,
+      "source_excerpt": "Điều 35. Nghĩa vụ của sinh viên\nI. Thực hiện nghĩa vụ của công dân theo quy định của pháp luật. Sinh viên | là người nước ngoài phải tuân thủ pháp luật Việt Nam, tôn trọng phong tục, tập quán của Việt Nam.\n2. Thực hiện đúng các quy chế, quy định của Đại học Quốc gia Hà Nội và của đơn vị đào tạo về công tác sinh viên.\n3. Những việc sinh viên không được làm: Sử dụng văn bằng, chứng chỉ giả;\nvi phạm kỷ luật phòng thi, xin điểm; học, thi, thực tập hộ người khác hoặc nhờ | người khác học, thi, thực tập hộ; sao chép tài liệu mà không trích dẫn hoặc nhờ làm hộ tiêu luận, khóa luận, đồ án tốt nghiệp, công trình nghiên cứu khoa học; thực hiện, tham gia các hoạt động trái pháp luật. | Sinh viên không trung thực và có hành vi gian lận trong nghiên cứu khoa | học, làm tiêu luận, khóa luận, đồ án tốt nghiệp, bị kỷ luật từ mức đình chỉ học tập | một năm đến mức buộc thôi học.\n4. Sinh viên có trách nhiệm thực hiện đúng các quy định về kỷ luật phòng thi, nếu vi phạm sẽ bị kỷ luật ở các mức sau:\na) Khiền trách: Áp dụng đồi với sinh viên phạm lỗi 1 lần nhìn bài của người | khác, trao đồi bài, thảo luận bài trong giờ thi. Sinh viên bị khiên trách khi thi học phần nào sẽ bị trừ 25% số điểm đạt được của bài thi học phần đó;\nb) Cảnh cáo: áp dụng đồi với sinh viên vi phạm một trong các lỗi: |\n- Đã bị khiên trách 1 lần nhưng trong giờ thi học phần đó vẫn tiếp tục vi phạm quy định;\n- Trao đồi bài làm, giấy nháp với người khác; |\n- Chép bài của người khác. Những bài thi đã có kết luận là giống nhau thì xử lý như nhau, trừ trường hợp người bị xử lý có đủ bằng chứng chứng tỏ mình thực sự bị quay cóp t"
+    },
+    {
+      "id": "Q_AUTO_13",
+      "question": "Sinh viên cần đáp ứng những điều kiện nào để được dự thi kết thúc học phần?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương VI - NGHĨA VỤ VÀ QUYÊN LỢI CỦA SINH VIÊN |",
+      "target_articles": [
+        38
+      ],
+      "page_start": 39,
+      "source_excerpt": "Điều 38. Tô chức kiêm tra đánh giá và thi kết thúc học phân |\n\nl. Việc kiểm tra đánh giá và chấm điểm bộ phận của mỗi học phần do giảng viên lớp học phần trực tiếp thực hiện và thông báo kết quả cho sinh viên, chậm nhất 7 ngày làm việc kê từ sau ngày kiểm tra hoặc ngày nộp tiêu luận, bài tập lớn.\n\n|\nSinh viên chưa có điểm đánh giá bộ phận vì có lý do chính đáng được Chủ nhiệm Khoa/Bộ môn và giảng viên đồng ý tô chức kiểm tra đánh giá bô sung cho sinh viên. | Sinh viên chỉ được dự thi kết thúc học phần nếu có điểm đánh giá bộ phận lớn hơn 0, trả học phí đầy đủ và đáp ứng các điều kiện kêt thúc học phân do thủ trưởng đơn vị phụ trách học phân quy định.\n2. Đơn vị đào tạo tô chức thi kêt thúc học phân. Đôi với các học phân chung thực hiện theo quy định của Đại học Quôc gia Hà Nội.\nCuối mỗi học kỳ, đơn vị đào tạo tô chức một kỳ thi chính và nêu có điều kiện tô chức thêm một kỳ thị phụ. Đôi với mỗi học phân, sinh viên chỉ được dự thi một | lần trong cùng một kỳ thi. Kỳ thi phụ chỉ dành cho những sinh viên chưa dự kỳ thi | chính vì lý do chính đáng và được thủ trưởng đơn vị đào tạo cho phép.\n3. Lịch thi của kỳ thi chính phai được thông báo trước ít nhât 1 tháng, lịch thi của kỳ thi phụ phai dược thông báo trước ít nhất 1 tuân. Trong kỳ thi, từng học phân được tô chức thi riêng biệt, không bộ trí thi ghép một sô học phân trong cùng một buổi thi của một sinh viên.\n4. Chậm nhất một ngày sau khi kết thúc giảng dạy học phân, giảng viên gửi danh sách sinh viên được dự thi, không được dự thị kết thúc học phân (có nêu rõ lý do) về Phòng Đào tạo. Căn cứ đê nghị của giảng viên và nghĩa vụ k"
+    },
+    {
+      "id": "Q_AUTO_14",
+      "question": "Theo quy định về cách tính điểm, điểm học phần được xác định như thế nào từ điểm đánh giá bộ phận và điểm thi kết thúc học phần trước khi chuyển sang điểm chữ?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương VI - NGHĨA VỤ VÀ QUYÊN LỢI CỦA SINH VIÊN |",
+      "target_articles": [
+        41
+      ],
+      "page_start": 43,
+      "source_excerpt": "Điều 41. Cách tính điểm đánh giá bộ phận, điểm học phần\n1. Điểm đánh giá bộ phận và điểm thi kết thúc học phần được chấm theo thang điểm 10 (từ 0 dến 10), có lẻ đến một chữ số thập phân.\n2. Điểm học phần là tổng của điểm đánh giá bộ phận và điểm thi kết thúc học phần sau khi đã tính trọng số được quy định trong đề cương học phần và được làm tròn đến một chữ số thập phân, sau đó được chuyên thành điểm chữ.\na) Loại đạt có phân mức:\n90-10 tương ứng với AT 85 —8,90 tương ứng với A\na 8,)0- 8⁄4 tương ứng với B' 7,0-7,9 tương ứng với B 6,5-6,9 tương ứng với c 5,5—6.,4 tương ứng với C 50-54 tương ứng với gi 4,0-4.9 tương ứng với D\nb) Loại đạt không phân mức: áp dụng cho các học phần chỉ yêu cầu đạt, không tính vào điểm trung bình học tập; P: từ 5,0 trở lên.\nc) Loại không đạt: Dưới4,0 tương ứng với F |\nd) Đối với những học phần chưa đủ cơ sở đề đưa vào tính điểm trung bình chung học kỳ, khi xếp mức đánh giá được sử dụng các ký hiệu sau:\nI - Chưa đủ điểm đánh giá bộ phận | X - Chưa có kết quả thi kết thúc học phần\nđ) Đối với những học phần được Thủ trưởng đơn vị đào tạo cho phép công | nhận tín chỉ, chuyên điểm hoặc được đánh giá đầu học kỳ (nếu có), khi xếp mức đánh giá sử dụng ký hiệu R viết sau điểm học phần. |\n3. Việc xếp loại các mức điểm A+, A, B+,B, C+, C, D+, D, F được áp dụng cho các trường hợp sau đây:\na) Những học phần mà sinh viên đã có đủ điểm đánh giá bộ phận;\nb) Chuyển đôi từ mức đánh giá I, sau khi đã có các kết quả điểm đánh giá | bộ phận mà trước đó sinh viên được giang viên cho phép nợ;\nc) Chuyên đôi từ mức đánh giá X sau khi nhận được kết quả thi kết thúc học phần"
+    },
+    {
+      "id": "Q_AUTO_15",
+      "question": "Theo quy định về cảnh báo học vụ, tổng số tín chỉ của các học phần bị điểm F còn tồn đọng tính từ đầu khóa học đến thời điểm xét phải vượt quá bao nhiêu tín chỉ để sinh viên bị cảnh báo?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương VI - NGHĨA VỤ VÀ QUYÊN LỢI CỦA SINH VIÊN |",
+      "target_articles": [
+        44
+      ],
+      "page_start": 47,
+      "source_excerpt": "Điều 44. Xử lý học vụ Sau mỗi học kỳ chính, đơn vị đào tạo thực hiện xử lý học vụ. Kết quả học | tập của học kỳ phụ được tính vào kết quả học tập của học kỳ chính ngay trước học kỳ phụ.\n1. Cảnh báo học vụ Đơn vị đào tạo thực hiện cảnh báo học vụ theo từng học kỳ cho sinh viên có kết quả học tập như sau:\na) Điểm trung bình chung tích luỹ đạt dưới 1,20 đối với sinh viên năm thứ nhất, dưới 1,40 đối với sinh viên năm thứ hai, dưới 1,60 đối với sinh viên năm thứ ba hoặc dưới 1,80 đồi với sinh viên các năm tiếp theo và cuối khoá;\nb) Điềm trung bình chung học kỳ đạt dưới 0,80 đối với học kỳ đầu của khóa học, dưới 1,00 đối với các học kỳ tiếp theo;\nc) Tổng số tín chỉ của các học phần bị điểm F còn tồn đọng tính từ đầu khoá học đến thời điểm xét đã quá 24 tín chỉ hoặc tổng số tín chỉ không đạt trong học kì vượt quá 50% khói lượng đăng kí học trong học kì.\nTùy theo đặc diêm của từng đơn vị đào tạo, thủ trưởng đơn vị quy định áp dụng một hoặc hai trong ba điều kiện nêu trên để cảnh báo kết quả học tập của sinh viên và quy định số lần cảnh báo học vụ, nhưng không quá 2 lần liên tiếp.\n2. Buộc thôi học Sau mỗi học kỳ, sinh viên bị buộc thôi học nếu thuộc một trong các trường hợp sau:\na) Có số lần cảnh báo kết quả học tập vượt quá giới hạn theo quy định của Thủ trưởng đơn vị đào tạo;\nb) Vượt quá thời gian tối đa được phép học quy định tại khoản 1, Điều 17 của\nQuy chế này:\nc) BỊ kỷ luật lần thứ hai vì lý do thi hộ hoặc nhờ người thi hộ theo quy định tại điểm d, khoản 4, Điều 35 của Quy chế này hoặc bị kỷ luật ở mức xóa tên khỏi | danh sách sinh viên của dơn vị đào tạo; |\nd) Không đăng ký h"
+    },
+    {
+      "id": "Q_AUTO_16",
+      "question": "Sinh viên được công nhận tốt nghiệp và cấp bằng trong thời hạn bao lâu tính từ thời điểm đáp ứng đầy đủ điều kiện tốt nghiệp và hoàn thành nghĩa vụ với cơ sở đào tạo?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương VI - NGHĨA VỤ VÀ QUYÊN LỢI CỦA SINH VIÊN |",
+      "target_articles": [
+        47
+      ],
+      "page_start": 49,
+      "source_excerpt": "Điều 47. Công nhận tốt nghiệp và cấp bằng đại học\n1. Định kỳ mỗi năm 4 lần (tháng 3, tháng 6 và tháng 7, tháng 9, tháng 12), thủ trưởng đơn vị đào tạo ra quyết định thành lập Hội đồng xét tốt nghiệp cho sinh viên đã hoàn thành chương trình đào tạo của đơn vị. Hội đồng xét tốt nghiệp do thủ trưởng hoặc cấp phó của thủ trưởng đơn vị đào tạo làm Chủ tịch, đại diện lãnh đạo Phòng Đào tạo làm ủy viên thư ký và một số ủy viên khác. Những sinh viên đủ điều kiện tốt nghiệp được công nhận tốt nghiệp và cấp bằng trong thời hạn 03 tháng tính từ thời điểm sinh viên đáp ứng đầy đủ điều kiện tốt nghiệp và hoàn thành nghĩa vụ với cơ sở đào tạo.\n2. Trong thời hạn 03 tháng tính từ thời điểm sinh viên đáp ứng đầy đủ điều kiện tốt nghiệp và hoàn thành nghĩa vụ với đơn vị đào tạo, trên cơ sở đề nghị của Hội đồng xét tốt nghiệp, Hiệu trưởng trường đại học thành viên ra quyết định công nhận tốt nghiệp và cấp bằng đại học cho sinh viên đào tạo tại trường mình, Giám đốc Đại học Quốc gia Hà Nội ra quyết định công nhận tốt nghiệp và cấp bằng đại học cho sinh viên đào tạo tại Trường/Khoa trực thuộc theo đề nghị của Hiệu trưởng/Chu nhiệm khoa.\n49 |\n3. Bằng tốt nghiệp đại học được cấp theo ngành học, trong bằng có ghi rõ tên ngành học, hình thức đào tạo, chương trình đào tạo, hạng tốt nghiệp. Đồi với ngành chính - ngành phụ, trong bằng ghi tên ngành học chính.\n4. Bản chính bằng tốt nghiệp chỉ cấp một lần, không cấp lại.\n5. Hạng tốt nghiệp được xác định theo điểm trung bình chung tích lũy của toàn khóa học, cụ thể như sau:\na) Xuất sắc: Điểm trung bình chung tích lũy từ 3,60 đến 4,00\nb) Giỏi: Điểm trung "
+    },
+    {
+      "id": "Q_AUTO_17",
+      "question": "Các đơn vị đào tạo phải công khai thông tin trên trang thông tin điện tử của mình chậm nhất bao nhiêu ngày trước khi tổ chức đào tạo?",
+      "question_type": "auto_single_clause",
+      "answerable": true,
+      "chapter": "Chương IX - TÔ CHỨC THỰC HIỆN",
+      "target_articles": [
+        50
+      ],
+      "page_start": 52,
+      "source_excerpt": "Điều 50. Chê độ báo cáo, lưu trữ, công khai thông tin |\n\n1. Trước ngày 31 tháng 12 hàng năm:\n\na) Các đơn vị đào tạo báo cáo Đại học Quộc gia Hà Nội về sô liệu sinh viên tuyên mới, tốt nghiệp, thôi học và đang học trong năm, dự kiên tôt nghiệp trong năm sau, tốt nghiệp đã có việc làm trong thời gian 12 tháng; phân loại theo đôi tượng đâu vào, ngành đào tạo, khóa đào tạo và hình thức đào tạo;\n\nb) Đơn vị đào tạo báo cáo Ủy ban nhân dân cập tỉnh nơi liên kêt đào tạo đôi với hình thức vừa làm vừa học (nêu có) về tình hình tuyên sinh và đào tạo tại địa phương.\n\n2. Đơn vị đào tạo có trách nhiệm lưu trữ, bảo quản an toàn các tài liệu liên quan tới công tác đào tạo theo các quy định do Bộ Giáo dục và Đào tạo ban hành.\n\na) Quyết định trúng tuyên, Phục lục văn băng (bản gôc), quyêt định công nhận tốt nghiệp, số gộc cấp phát băng tôt nghiệp cho sinh viên là tài liệu lưu trữ được bảo quản vĩnh viễn tại đơn vị đào tạo;\n\nb) Tài liệu khác liên quan đên tuyên sinh, đào tạo được lưu trữ, bảo quản trong suôt quá trình đào tạo;\n\nc) Việc tiêu hủy tài liệu liên quan tuyên sinh, dào tạo hệt thời gian lưu trữ được thực hiện theo quy định hiện hành của nhà nước.\n\n3. Đơn vị đào tạo công khai trên trang thông tin điện tử của mình chậm nhât 45 ngày trước khi tô chức đào tạo:\n\na) Quy chê đào tạo đại học của Đại học Quôc gia Hà Nội và các quy định quản lý đào tạo có liên quan của đơn vị;\n\nb) Quyết định mở ngành và các quyêt định tô chức đào tạo chính quy, vừa làm vừa học, liên kết đào tạo trong nước (nêu có) bảo đảm đây đủ các yêu câu theo\nQuy chế đào tạo đại học hiện hành đôi với chương trình sẽ tô chứ"
+    },
+    {
+      "id": "Q_MULTI_01",
+      "question": "Sinh viên chính quy tại Đại học Quốc gia Hà Nội muốn đăng ký học cùng lúc hai chương trình đào tạo phải đáp ứng đủ những điều kiện nào và thời gian tối đa hoàn thành đồng thời hai chương trình được giới hạn ra sao?",
+      "question_type": "realistic_multi_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO",
+      "target_articles": [
+        17,
+        26
+      ],
+      "page_start": 15,
+      "source_excerpt": "Điều 17. Khóa học\n\n1. Thời gian của khóa học\n\na) Thời gian thiết kế của khóa học đào tạo chính quy là 8 học kỳ chính đối với đào tạo cử nhân, từ 9 đến 10 học kỳ chính đối với đào tạo kĩ sư, 10 học kỳ chính đối với đào tạo dược sĩ, 12 học kỳ chính đối với đào tạo bác sĩ:\n\nb) Thời gian theo kế hoạch học tập chuẩn toàn khoá đối với hình thức đào tạo vừa làm vừa học dài hơn tối thiểu 20% so với hình thức đào tạo chính quy của cùng chương trình đào tạo;\n\nc) Thời gian thiết kế của khóa học đào tạo văn bằng thứ hai do thủ trưởng đơn vị đào tạo quy định cho từng sinh viên trên cơ sở khói lượng kiến thức đã được tích lũy và kết quả học tập được bảo lưu, nhưng không vượt quá thời gian thiết kế của chương trình đào tạo chính quy tương ứng; |\n\nd) Thời gian tối đa đề sinh viên hoàn thành khoá học không vượt quá 2 làn thời gian theo kế hoạch học tập chuẩn toàn khoá đối với mỗi hình thức đào tạo. Đối với sinh viên học liên thông đã được miễn trừ khối lượng tín chỉ tích lũy, thời gian tối đa để sinh viên hoàn thành khóa học được xác định trên cơ sở thời gian theo kế | hoạch học tập chuân toàn khoá giảm tương ứng với khói lượng được miễn trừ;\n\nđ) Thời gian khóa học đồng thời hai chương trình đào tạ\n\nĐiều 26. Học cùng lúc hai chương trình đào tạo\n\n1. Sinh viên đang học tại các đơn vị đào tạo của Đại học Quốc gia Hà Nội theo hình thức đào tạo chính quy được đăng ký học thêm một chương trình đào tạo thứ hai nếu có đủ các diều kiện:\n\na) Ngành học chính của chương trình đào tạo thứ hai phải khác ngành học chính của chương trình đào tạo thứ nhất;\n\nb) Đã học ít nhât hai học kỳ của chương trình đào tạo thứ nhât; |\n\nc) Điểm trung bình chung tất cả các học phần tính từ đầu khóa học đến thời điểm đăng ký học chương trình đào tạo thứ hai đạt từ 2,5 trở lên và đáp ứng ngưỡng bảo đảm chất lượng dầu vào của chương trình thứ hai trong năm tuyển sinh hoặc điểm trung bình chung tất cả các học phần tính từ đầu khóa học đến thời điểm đăng ký học chương trình dào tạo thứ hai đạt từ 2,0 trở lên và đáp ứng điều kiện trúng | tuyển của chương trình thứ hai trong năm tuyển sinh;\n\n|\n| 24 |\nd) Sinh viên có đơn xin học thêm chương trình đào tạo thứ hai và tra học phí theo quy định của đơn vị đào tạo.\n2. Đơn vị tổ chức chương trình đào tạo thứ hai đề xuất, tổ chức thầm định các học phần cần tích lũy đề hoàn thành chương trình đào tạo thứ hai và công nhận những học phần tương đương của chương trình đào tạo "
+    },
+    {
+      "id": "Q_MULTI_02",
+      "question": "Đơn vị đào tạo thực hiện cảnh báo học vụ sau mỗi học kỳ chính trong những trường hợp nào, và sinh viên bị buộc thôi học trong các trường hợp nào liên quan đến cảnh báo học vụ, thời gian học tối đa hoặc nghỉ học tạm thời?",
+      "question_type": "realistic_multi_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO; Chương VI - NGHĨA VỤ VÀ QUYÊN LỢI CỦA SINH VIÊN |",
+      "target_articles": [
+        17,
+        36,
+        44
+      ],
+      "page_start": 15,
+      "source_excerpt": "Điều 17. Khóa học\n\n1. Thời gian của khóa học\n\na) Thời gian thiết kế của khóa học đào tạo chính quy là 8 học kỳ chính đối với đào tạo cử nhân, từ 9 đến 10 học kỳ chính đối với đào tạo kĩ sư, 10 học kỳ chính đối với đào tạo dược sĩ, 12 học kỳ chính đối với đào tạo bác sĩ:\n\nb) Thời gian theo kế hoạch học tập chuẩn toàn khoá đối với hình thức đào tạo vừa làm vừa học dài hơn tối thiểu 20% so với hình thức đào tạo chính quy của cùng chương trình đào tạo;\n\nc) Thời gian thiết kế của khóa học đào tạo văn bằng thứ hai do thủ trưởng đơn vị đào tạo quy định cho từng sinh viên trên cơ sở khói lượng kiến thức đã được tích lũy và kết quả học tập được bảo lưu, nhưng không vượt quá thời gian thiết kế của chương trình đào tạo chính quy tương ứng; |\n\nd) Thời gian tối đa đề sinh viên hoàn thành khoá học không vượt quá 2 làn thời gian theo kế hoạch học tập chuẩn toàn khoá đối với mỗi hình thức đào tạo. Đối với sinh viên học liên thông đã được miễn trừ khối lượng tín chỉ tích lũy, thời gian tối đa để sinh viên hoàn thành khóa học được xác định trên cơ sở thời gian theo kế | hoạch học tập chuân toàn khoá giảm tương ứng với khói lượng được miễn trừ;\n\nđ) Thời gian khóa học đồng thời hai chương trình đào tạ\n\nĐiều 36. Quyền lợi của sinh viên\nI. Được hưởng dầy đủ chế độ, chính sách hiện hành của Đảng, Nhà nước cũng như các quy chê, quy định của Đại học Quốc gia Hà Nội và của đơn vị đào tạo.\n2. Được phép thôi học vì lý do chủ quan của cá nhân, trong trường hợp này, sinh viên phải hoàn trả cho đơn vị đào tạo toàn bộ kinh phí đào tạo từ ngân sách nhà nước trong thời gian theo học.\n3. Sinh viên được xin nghỉ học tạm thời và bảo lưu kêt quả đã học trong các trường hợp sau đây:\n\na) Được động viên vào lực lượng vũ trang;\n\nb) Được cơ quan có thâm quyên điều động, đại diện quốc gia tham dự các kỳ thị, giải đâu quôc tê;\n\nc) Bị ôm, thai sản hoặc tai nạn phải điều trị thời gian dài có chứng nhận của cơ sở khám bệnh, chữa bệnh có thâm quyên theo quy định của Bộ Y tê;\n\nd) Vì lý do cá nhân khác nhưng phải học tôi thiêu 01 học kỳ và không thuộc các trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật và phải đạt điêm trung bình chung tích lũy tôi thiêu 2,0. Thời gian nghỉ học tạm thời vì nhu câu cá nhân được tính vào thời gian tôi da được phép học.\n\nSinh viên nghỉ học tạm thời nêu muôn học tiệp phải có đơn đê nghị thủ trưởng đơn vị đào tạo giải quyết chậm nhât 2 tuân trước khi hệt thời hạn nghỉ học \n\nĐiều 44. Xử lý học vụ Sau mỗi học kỳ chính, đơn vị đào tạo thực hiện xử lý học vụ. Kết quả học | tập của học kỳ phụ được tính vào kết quả học tập của học kỳ chính ngay trước học kỳ phụ.\n1. Cảnh báo học vụ Đơn vị đào tạo thực hiện cảnh báo học vụ theo từng học kỳ cho sinh viên có kết quả học tập như sau:\na) Điểm trung bình chung tích luỹ đạt dưới 1,20 đối với sinh viên năm thứ nhất, dưới 1,40 đối với sinh viên năm thứ hai, dưới 1,60 đối với sinh viên năm thứ ba hoặc dưới 1,80 đồi với sinh viên các năm tiếp theo và cuối khoá;\nb) Điềm trung bình chung học kỳ đạt dưới 0,80 đối với học kỳ đầu của khóa học, dưới 1,00 đối với các học kỳ tiếp theo;\nc) Tổng số tín chỉ của các học phần bị điểm F còn tồn đọng tính từ đầu khoá học đến thời điểm xét đã quá 24 tín chỉ hoặc tổng số tín chỉ không đạt trong học kì vượt quá 50% khói lượng đăng kí học trong học kì.\nTùy theo đặc diêm của từng đơn vị đào tạo, thủ trưởng đơn vị quy định áp dụng một hoặc hai trong ba điều kiện nêu trên để cảnh báo kết quả học tập của sinh viên và quy định số lần cảnh báo học vụ, nhưng không quá 2 lần liên tiếp.\n2. Buộc thôi học Sau mỗi học kỳ, sinh viên bị buộc thôi học nếu thuộc một trong các trường hợp sau:\na) Có số lầ"
+    },
+    {
+      "id": "Q_MULTI_03",
+      "question": "Mức điểm trung bình chung học kỳ để xếp loại học lực Xuất sắc và Giỏi được quy định như thế nào, và yêu cầu điểm trung bình chung tích lũy tối thiểu để xét công nhận tốt nghiệp đối với chương trình tài năng, chất lượng cao khác chương trình chuẩn ra sao?",
+      "question_type": "realistic_multi_clause",
+      "answerable": true,
+      "chapter": "Chương VI - NGHĨA VỤ VÀ QUYÊN LỢI CỦA SINH VIÊN |",
+      "target_articles": [
+        45,
+        46
+      ],
+      "page_start": 48,
+      "source_excerpt": "Điều 45. Xếp loại học lực\n1. Loại học lực là căn cứ đề xác định khối lượng học tập sinh viên được đăng ký trong học kỳ kế tiếp. Trường hợp loại học lực của sinh viên được xác định vào thời điểm sau khi sinh viên đã đăng ký học phần, sinh viên phải rút bớt học phần trong giới hạn khôi lượng quy định.\n2. Sau mỗi học kỳ, căn cứ vào điểm trung bình chung học kỳ, học lực của sinh viên được xếp thành các loại sau: |\na) Xuất sắc: Diễm trung bình chung học kỳ từ 3,60 dến 4,00\nb) Giỏi: Điểm trung bình chung học kỳ từ 3,20 đến 3,59\nc) Khá: Điểm trung bình chung học kỳ từ 2,50 đến 3,19\nd) Trung bình: Điểm trung bình chung học kỳ từ 2,00 đến 2,49\nđ) Yếu: Điểm trung bình chung học kỳ đạt dưới 2,0 nhưng chưa thuộc trường hợp bị buộc thôi học.\nChương VIHI ^ˆ ˆ M ^ˆ CONG NHẠN TỐT NGHIỆP\n\nĐiều 46. Điều kiện tốt nghiệp ]. Sinh viên sau khi hoàn thành chương trình đào tạo được xét công nhận tốt nghiệp nêu có đủ các điều kiện sau:\na) Trong thời gian học tập tối đa của khóa học;\nb) Cho đến thời điểm xét tốt nghiệp, sinh viên không đang trong thời gian bị truy cứu trách nhiệm hình sự;\n|\nc) Tích lũy đủ số tín chỉ quy định trong chương trình đào tạo;\nd) Điểm trung bình chung tích lũy của khóa học đạt từ 2,00 trở lên. Đồi với chương trình đào tạo tài năng, chất lượng cao đạt từ. 2,50 trở lên;\nđ) Đạt trình độ ngoại ngữ quy định tại khoan 3, Điều 13 của Quy chế này;\ne) Đáp ứng những yêu cầu về kết quả học tập đối với một số học phần chuyên môn đặc thù mà Đại học Quốc gia Hà Nội và đơn vị đào tạo có quy định bằng văn bản;\ng) Được đánh giá dạt các học phần giáo dục quốc phòng - an ninh, giáo dục thể chất và kỹ năng bô trợ;\nh) Có đơn gửi Phòng Đào tạo đề nghị được xét tốt nghiệp trong trường hợp | đủ điều kiện tốt nghiệp sớm hoặc muộn so với thời gian thiết kế của khóa học. |\n2. Sinh viên không đủ điều kiện tốt nghiệp chương trình đào tạo tài năng, chất lượng cao được quy đôi điềm như quy định ở Điều 22 đề xem xét công nhận tốt nghiệp và cấp bằng dại học chính quy hệ chuẩn ngành"
+    },
+    {
+      "id": "Q_MULTI_04",
+      "question": "Sinh viên được xin nghỉ học tạm thời và bảo lưu kết quả đã học trong những trường hợp nào, và khi trở lại học tiếp ở lớp khóa mới có học phần khác biệt so với chương trình cũ thì giải quyết ra sao?",
+      "question_type": "realistic_multi_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO; Chương VI - NGHĨA VỤ VÀ QUYÊN LỢI CỦA SINH VIÊN |",
+      "target_articles": [
+        20,
+        36
+      ],
+      "page_start": 17,
+      "source_excerpt": "Điều 20. Tổ chức giảng dạy và học tập\n\nÌ. Lớp khóa học\n\na) Lớp khóa học được tổ chức cho các sinh viên cùng một ngành học trong cùng một khóa học và ôn định từ đầu đến cuối mỗi khóa. Phụ trách lớp khóa học là giáo viên chủ nhiệm. Đại diện lớp khóa học là Ban cán sự lớp.\n\nb) Lớp khóa học được gọi tên theo ngành học và năm nhập học của sinh |\n\nA ; — _ , : Ầ ° ' - |\nviên, có mã hiệu theo quy định cua Đại học Quôc gia Hà Nội. |\n\nc) Sinh viên được phép nghỉ học tạm thời, khi trở lại học tiếp, được bồ trí vào lớp khóa học phù hợp với khối lượng kiến thức đã tích lũy nhưng giữ nguyên mã sinh viên đã được cấp. Trường hợp sinh viên được bồ trí vào lớp khóa học có những học phần trong chương trình đào tạo khác biệt so với chương trình đào tạo mà sinh viên đã theo học trước khi nghỉ học tạm thời, thủ trưởng đơn vị đào tạo\nquyết định cho sinh viên được bảo lưu hoặc phải học bổ sung những học phần tương đương.\nl7\n\n2. Lớp học phần\n\na) Lớp học phần được tổ chức cho sinh viên học cùng một học phần trong cùng một học kỳ. Đơn vị đào tạo phụ trách học phần có trách nhiệm thành lập và quản lý lớp học phần;\n\nb) Tên lớp học phần được gọi theo mã học phần. Một học phần có nhiều lớp học phần, thì tên mỗi \n\nĐiều 36. Quyền lợi của sinh viên\nI. Được hưởng dầy đủ chế độ, chính sách hiện hành của Đảng, Nhà nước cũng như các quy chê, quy định của Đại học Quốc gia Hà Nội và của đơn vị đào tạo.\n2. Được phép thôi học vì lý do chủ quan của cá nhân, trong trường hợp này, sinh viên phải hoàn trả cho đơn vị đào tạo toàn bộ kinh phí đào tạo từ ngân sách nhà nước trong thời gian theo học.\n3. Sinh viên được xin nghỉ học tạm thời và bảo lưu kêt quả đã học trong các trường hợp sau đây:\n\na) Được động viên vào lực lượng vũ trang;\n\nb) Được cơ quan có thâm quyên điều động, đại diện quốc gia tham dự các kỳ thị, giải đâu quôc tê;\n\nc) Bị ôm, thai sản hoặc tai nạn phải điều trị thời gian dài có chứng nhận của cơ sở khám bệnh, chữa bệnh có thâm quyên theo quy định của Bộ Y tê;\n\nd) Vì lý do cá nhân khác nhưng phải học tôi thiêu 01 học kỳ và không thuộc các trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật và phải đạt điêm trung bình chung tích lũy tôi thiêu 2,0. Thời gian nghỉ học tạm thời vì nhu câu cá nhân được tính vào thời gian tôi da được phép học.\n\nSinh viên nghỉ học tạm thời nêu muôn học tiệp phải có đơn đê nghị thủ trưởng đơn vị đào tạo giải quyết chậm nhât 2 tuân trước khi hệt thời hạn nghỉ học "
+    },
+    {
+      "id": "Q_MULTI_05",
+      "question": "Khối lượng tín chỉ đăng ký tối thiểu và tối đa trong mỗi học kỳ chính được quy định như thế nào, và sinh viên muốn rút bớt học phần đã đăng ký sau khi có danh sách lớp chính thức phải đảm bảo những điều kiện gì?",
+      "question_type": "realistic_multi_clause",
+      "answerable": true,
+      "chapter": "Chương II - TÔ CHỨC ĐÀO TẠO",
+      "target_articles": [
+        21,
+        23
+      ],
+      "page_start": 18,
+      "source_excerpt": "Điều 21. Tổ chức đăng ký học phần\n\nl. Số tín chỉ đăng ký học trong mỗi học kỳ chính (k&;ông bao gồm các học phân giáo dục thể chát, giáo dục quốc phòng - an ninh, kỹ năng bổ trợ, cai thiện điểm, tự chọn tự do) đảm bảo điều kiện khói lượng đăng ký tối thiều không ít hơn 2/3 khối lượng trung bình một học kỳ theo kế hoạch học tập chuẩn; khối lượng tối đa không vượt quá 3/2 khối lượng trung bình một học kỳ theo kế hoạch học tập chuẩn (không tính học kỳ cuối khóa).\nTrường hợp sinh viên có nguyện vọng đăng ký học ít hơn số tín chỉ tối thiểu trong một học kỳ phải được sự đông ý của thủ trưởng đơn vị đào tạo.\n\nĐồi với học kỳ phụ: Thủ trưởng đơn vị đào tạo quy dịnh. |\n\n2. Đăng ký học phần |\n\na) Việc tổ chức đăng ký học các học phân trong chương trình đào tạo do thủ trưởng đơn vị đào tạo quy định. Sinh viên được đăng ký học và thi các học phân trong chương trình đào tạo (theo ngôn ngữ quy định) do bật kỳ một đơn vị đào tạo nào thuộc Đại học Quốc gia Hà Nội tô chức giảng dạy. Kêt quả các học phân này được chuyên đổi và được công nhận ở tất cả các đơn vị đào tạo trong Đại học Quốc gia Hà Nội;\n\nb) Các đơn vị đào tạo có trách nhiệm thông báo băng văn bản và trên trang | thông tin điện tử của đơn\n\nĐiều 23. Rút bớt học phần đã đăng ký\n1. Việc rút bớt học phần áp dụng cho các trường hợp:\na) Theo nhu cầu và khả năng lựa chọn của sinh viên;\nb) Sau khi đã dăng ký học phần, hạng học lực của sinh viên được xác định là phải rút bớt học phần trong giới hạn khối lượng quy định;\nc) Điềm trung bình chung học kỳ dưới 2,00 nhưng chưa thuộc diện bị buộc | thôi học, sinh viên được đăng ký học không quá 18 tín chỉ trong mỗi học kỳ chính.\n2. Việc rút bớt học phần chỉ được chấp nhận trong 2 tuân kể từ đầu học kỳ chính, 1 tuần kể từ đầu học kỳ phụ và được trả lại học phí. Ngoài thời hạn trên, học | phần vẫn được giữ nguyên trong phiếu đăng ký học, nếu sinh viên không học sẽ phải nhận diểm F và không được trả lại học phí.\n3. Điều kiện rút bớt các học phần đã đăng ký (sau khi có danh sách lớp chính thức):\na) Sinh viên phải tự viết đơn gửi Phòng Đào tạo;\nb) Được thủ trưởng đơn vị đào tạo chấp nhận;\nc) Không vi phạm quy định tại khoản 1, Điều 21 của Quy chế này.\nSinh viên chỉ dược phép không lên lớp đối với học phần xin rút bớt sau khi giảng viên phụ trách học phân nhận được giấy báo của Phòng Đào tạo."
+    },
+    {
+      "id": "Q_NEG_01",
+      "question": "Theo Quy chế đào tạo đại học 3626 của ĐHQGHN, đơn giá học phí cụ thể tính bằng tiền đồng cho mỗi tín chỉ khối ngành Công nghệ thông tin và mức phí nội trú ký túc xá hàng tháng là bao nhiêu?",
+      "question_type": "negative_unanswerable",
+      "answerable": false,
+      "chapter": "Ngoài phạm vi Quy chế 3626",
+      "target_articles": [],
+      "page_start": 0,
+      "source_excerpt": "",
+      "unanswerable_reason": "Quy chế đào tạo đại học 3626/QĐ-ĐHQGHN chỉ quy định nguyên tắc nộp học phí, hoàn toàn không quy định bảng đơn giá tiền đồng/tín chỉ hay phí nội trú ký túc xá."
+    },
+    {
+      "id": "Q_NEG_02",
+      "question": "Quy chế đào tạo 3626 quy định mức thưởng tiền mặt bao nhiêu triệu đồng và miễn học phí mấy học kỳ cho sinh viên đạt giải Nhất kỳ thi Olympic Tin học sinh viên toàn quốc?",
+      "question_type": "negative_unanswerable",
+      "answerable": false,
+      "chapter": "Ngoài phạm vi Quy chế 3626",
+      "target_articles": [],
+      "page_start": 0,
+      "source_excerpt": "",
+      "unanswerable_reason": "Quy chế 3626 chỉ quy định về nghiên cứu khoa học và công nhận tín chỉ/điểm thưởng nếu có theo quy định đơn vị, không hề quy định định mức thưởng tiền mặt triệu đồng hay số học kỳ miễn học phí cho giải Olympic."
+    },
+    {
+      "id": "Q_NEG_03",
+      "question": "Định mức phụ cấp độc hại phòng thí nghiệm và chế độ cấp phát máy tính xách tay công vụ cho giảng viên thỉnh giảng tại ĐHQGHN được quy định cụ thể ra sao trong Quy chế 3626?",
+      "question_type": "negative_unanswerable",
+      "answerable": false,
+      "chapter": "Ngoài phạm vi Quy chế 3626",
+      "target_articles": [],
+      "page_start": 0,
+      "source_excerpt": "",
+      "unanswerable_reason": "Nội dung thuộc phạm vi quản trị tài chính - tài sản và chế độ tiền lương nhân sự, hoàn toàn không tồn tại trong Quy chế đào tạo đại học 3626."
+    }
+  ]
+}

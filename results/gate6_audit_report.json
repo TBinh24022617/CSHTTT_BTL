@@ -1,0 +1,49 @@
+{
+  "all_6_conditions_passed": true,
+  "docx_checked": "C:\\Users\\hoand\\Documents\\BTLCSHTTT\\Bao_cao_BTL_CSHTTT_24022617.docx",
+  "conditions": {
+    "condition_1_models_consistency": {
+      "passed": true,
+      "counts_in_docx": {
+        "openai/gpt-oss-120b": 21,
+        "qwen/qwen3.8-27b": 10,
+        "all-MiniLM-L6-v2": 12,
+        "paraphrase-multilingual-MiniLM-L12-v2": 6
+      },
+      "issues": []
+    },
+    "condition_2_sample_sizes_and_doc_lengths": {
+      "passed": true,
+      "verified_sizes": {
+        "table4_n": 50,
+        "embedding_ablation_n": 50,
+        "figure1_samples": 25,
+        "block2_questions": 25,
+        "total_ocr_chars": 95300,
+        "main_articles_chars": 92969
+      },
+      "issues": []
+    },
+    "condition_3_text_chart_sync": {
+      "passed": true,
+      "verified_figures_count": 11,
+      "pdf_exists": true,
+      "pdf_total_pages": 44,
+      "issues": []
+    },
+    "condition_4_human_audit_consistency": {
+      "passed": true,
+      "issues": []
+    },
+    "condition_5_real_csv_provenance": {
+      "passed": true,
+      "weighted_wilcoxon_p": 0.0016727447509765625,
+      "issues": []
+    },
+    "condition_6_cli_reproducibility": {
+      "passed": true,
+      "verified_scripts_count": 14,
+      "issues": []
+    }
+  }
+}

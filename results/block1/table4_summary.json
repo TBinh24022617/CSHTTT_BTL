@@ -1,0 +1,251 @@
+{
+  "n_completed": 50,
+  "judge_model": "openai/gpt-oss-120b",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "paper_table4_original": {
+    "RAGAS": {
+      "faithfulness": 0.95,
+      "answer_relevance": 0.78,
+      "context_relevance": 0.7
+    },
+    "GPT Score": {
+      "faithfulness": 0.72,
+      "answer_relevance": 0.52,
+      "context_relevance": 0.63
+    },
+    "GPT Ranking": {
+      "faithfulness": 0.54,
+      "answer_relevance": 0.4,
+      "context_relevance": 0.52
+    }
+  },
+  "methods": {
+    "RAGAS": {
+      "faithfulness": {
+        "n": 50,
+        "wins": 46,
+        "losses": 0,
+        "ties": 4,
+        "tie_rate": 0.08,
+        "acc_random_tie": 0.96,
+        "acc_random_ci95": [
+          0.9,
+          1.0
+        ],
+        "acc_half_tie": 0.96,
+        "acc_half_ci95": [
+          0.92,
+          0.99
+        ],
+        "paper_original_acc": 0.95,
+        "delta_vs_paper_random_tie": 0.01
+      },
+      "answer_relevance": {
+        "n": 50,
+        "wins": 24,
+        "losses": 26,
+        "ties": 0,
+        "tie_rate": 0.0,
+        "acc_random_tie": 0.48,
+        "acc_random_ci95": [
+          0.34,
+          0.62
+        ],
+        "acc_half_tie": 0.48,
+        "acc_half_ci95": [
+          0.34,
+          0.62
+        ],
+        "paper_original_acc": 0.78,
+        "delta_vs_paper_random_tie": -0.3
+      },
+      "context_relevance": {
+        "n": 50,
+        "wins": 45,
+        "losses": 5,
+        "ties": 0,
+        "tie_rate": 0.0,
+        "acc_random_tie": 0.9,
+        "acc_random_ci95": [
+          0.8,
+          0.98
+        ],
+        "acc_half_tie": 0.9,
+        "acc_half_ci95": [
+          0.8,
+          0.98
+        ],
+        "paper_original_acc": 0.7,
+        "delta_vs_paper_random_tie": 0.2
+      }
+    },
+    "GPT Score": {
+      "faithfulness": {
+        "n": 50,
+        "wins": 49,
+        "losses": 0,
+        "ties": 1,
+        "tie_rate": 0.02,
+        "acc_random_tie": 0.98,
+        "acc_random_ci95": [
+          0.94,
+          1.0
+        ],
+        "acc_half_tie": 0.99,
+        "acc_half_ci95": [
+          0.97,
+          1.0
+        ],
+        "paper_original_acc": 0.72,
+        "delta_vs_paper_random_tie": 0.26
+      },
+      "answer_relevance": {
+        "n": 50,
+        "wins": 45,
+        "losses": 0,
+        "ties": 5,
+        "tie_rate": 0.1,
+        "acc_random_tie": 0.94,
+        "acc_random_ci95": [
+          0.86,
+          1.0
+        ],
+        "acc_half_tie": 0.95,
+        "acc_half_ci95": [
+          0.91,
+          0.99
+        ],
+        "paper_original_acc": 0.52,
+        "delta_vs_paper_random_tie": 0.42
+      },
+      "context_relevance": {
+        "n": 50,
+        "wins": 19,
+        "losses": 2,
+        "ties": 29,
+        "tie_rate": 0.58,
+        "acc_random_tie": 0.74,
+        "acc_random_ci95": [
+          0.62,
+          0.86
+        ],
+        "acc_half_tie": 0.67,
+        "acc_half_ci95": [
+          0.59,
+          0.75
+        ],
+        "paper_original_acc": 0.63,
+        "delta_vs_paper_random_tie": 0.11
+      }
+    },
+    "GPT Ranking": {
+      "faithfulness": {
+        "n": 50,
+        "wins": 50,
+        "losses": 0,
+        "ties": 0,
+        "tie_rate": 0.0,
+        "acc_random_tie": 1.0,
+        "acc_random_ci95": [
+          1.0,
+          1.0
+        ],
+        "acc_half_tie": 1.0,
+        "acc_half_ci95": [
+          1.0,
+          1.0
+        ],
+        "paper_original_acc": 0.54,
+        "delta_vs_paper_random_tie": 0.46
+      },
+      "answer_relevance": {
+        "n": 50,
+        "wins": 49,
+        "losses": 1,
+        "ties": 0,
+        "tie_rate": 0.0,
+        "acc_random_tie": 0.98,
+        "acc_random_ci95": [
+          0.94,
+          1.0
+        ],
+        "acc_half_tie": 0.98,
+        "acc_half_ci95": [
+          0.94,
+          1.0
+        ],
+        "paper_original_acc": 0.4,
+        "delta_vs_paper_random_tie": 0.58
+      },
+      "context_relevance": {
+        "n": 50,
+        "wins": 21,
+        "losses": 6,
+        "ties": 23,
+        "tie_rate": 0.46,
+        "acc_random_tie": 0.68,
+        "acc_random_ci95": [
+          0.54,
+          0.8
+        ],
+        "acc_half_tie": 0.65,
+        "acc_half_ci95": [
+          0.55,
+          0.74
+        ],
+        "paper_original_acc": 0.52,
+        "delta_vs_paper_random_tie": 0.16
+      }
+    }
+  },
+  "mean_scores": {
+    "RAGAS": {
+      "faithfulness": {
+        "high_mean": 0.9710181020408163,
+        "low_mean": 0.31806625531914895
+      },
+      "answer_relevance": {
+        "high_mean": 0.89724866,
+        "low_mean": 0.9033425999999999
+      },
+      "context_relevance": {
+        "high_mean": 0.25597874000000004,
+        "low_mean": 0.18064919999999998
+      }
+    },
+    "GPT Score": {
+      "faithfulness": {
+        "high_mean": 9.489795918367347,
+        "low_mean": 1.66
+      },
+      "answer_relevance": {
+        "high_mean": 8.84,
+        "low_mean": 4.26
+      },
+      "context_relevance": {
+        "high_mean": 8.92,
+        "low_mean": 8.54
+      }
+    },
+    "GPT Ranking": {
+      "faithfulness": {
+        "high_mean": 1.0,
+        "low_mean": 0.0
+      },
+      "answer_relevance": {
+        "high_mean": 0.98,
+        "low_mean": 0.02
+      },
+      "context_relevance": {
+        "high_mean": 0.65,
+        "low_mean": 0.35
+      }
+    }
+  },
+  "parse_errors": {
+    "ragas_faith": 4,
+    "ragas_ar": 0,
+    "ragas_cr": 0
+  },
+  "total_tokens": 912502
+}

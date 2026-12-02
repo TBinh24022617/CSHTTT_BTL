@@ -1,0 +1,45 @@
+{
+  "n_samples": 20,
+  "judge_model": "openai/gpt-oss-120b",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "independent_3_calls": {
+    "n": 20,
+    "wins": 11,
+    "losses": 9,
+    "ties": 0,
+    "tie_rate": 0.0,
+    "acc_random_tie": 0.55,
+    "acc_random_ci95": [
+      0.35,
+      0.75
+    ],
+    "acc_half_tie": 0.55,
+    "acc_half_ci95": [
+      0.35,
+      0.75
+    ],
+    "mean_high": 0.9158206,
+    "mean_low": 0.9102671500000001,
+    "mean_margin": 0.0055534500000000014
+  },
+  "bundled_different_prompt": {
+    "n": 20,
+    "wins": 10,
+    "losses": 10,
+    "ties": 0,
+    "tie_rate": 0.0,
+    "acc_random_tie": 0.5,
+    "acc_random_ci95": [
+      0.3,
+      0.75
+    ],
+    "acc_half_tie": 0.5,
+    "acc_half_ci95": [
+      0.3,
+      0.75
+    ],
+    "mean_high": 0.8050466500000001,
+    "mean_low": 0.8275904000000001,
+    "mean_margin": -0.02254375
+  }
+}

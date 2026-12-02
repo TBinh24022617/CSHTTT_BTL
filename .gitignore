@@ -1,0 +1,29 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Third-party sample reference files (do not publish)
+Mau.pdf
+Mau2.pdf
+
+# Old draft reports with outdated student ID
+*2410603*

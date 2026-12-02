@@ -1,0 +1,105 @@
+{
+  "n_samples": 50,
+  "api_requests_used": 0,
+  "paper_ada002_reference_acc": 0.78,
+  "models": {
+    "sentence-transformers/all-MiniLM-L6-v2": {
+      "n": 50,
+      "wins": 24,
+      "losses": 26,
+      "ties": 0,
+      "tie_rate": 0.0,
+      "acc_random_tie": 0.48,
+      "acc_random_ci95": [
+        0.34,
+        0.62
+      ],
+      "acc_half_tie": 0.48,
+      "acc_half_ci95": [
+        0.34,
+        0.62
+      ],
+      "mean_high": 0.89724866,
+      "std_high": 0.087035648262267,
+      "mean_low": 0.9033425999999999,
+      "std_low": 0.08662777831124874,
+      "mean_margin": -0.006093939999999999
+    },
+    "sentence-transformers/all-mpnet-base-v2": {
+      "n": 50,
+      "wins": 30,
+      "losses": 20,
+      "ties": 0,
+      "tie_rate": 0.0,
+      "acc_random_tie": 0.6,
+      "acc_random_ci95": [
+        0.46,
+        0.74
+      ],
+      "acc_half_tie": 0.6,
+      "acc_half_ci95": [
+        0.46,
+        0.74
+      ],
+      "mean_high": 0.9057585399999999,
+      "std_high": 0.07755943230239502,
+      "mean_low": 0.8938223599999999,
+      "std_low": 0.09460431214721318,
+      "mean_margin": 0.011936140000000001
+    },
+    "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": {
+      "n": 50,
+      "wins": 24,
+      "losses": 26,
+      "ties": 0,
+      "tie_rate": 0.0,
+      "acc_random_tie": 0.48,
+      "acc_random_ci95": [
+        0.34,
+        0.62
+      ],
+      "acc_half_tie": 0.48,
+      "acc_half_ci95": [
+        0.34,
+        0.62
+      ],
+      "mean_high": 0.9067002799999999,
+      "std_high": 0.07629906946367067,
+      "mean_low": 0.91174328,
+      "std_low": 0.0879431079124894,
+      "mean_margin": -0.005043160000000003
+    }
+  },
+  "margin_correlations": {
+    "all-MiniLM-L6-v2_vs_all-mpnet-base-v2": {
+      "valid_n": 50,
+      "pearson_r": 0.9259583079888996,
+      "pearson_p": 6.165809188005782e-22,
+      "spearman_rho": 0.9166386554621849,
+      "mae": 0.03173272,
+      "rmse": 0.04661563306703021,
+      "exact_match_rate": 0.0,
+      "within_005_rate": 0.82
+    },
+    "all-MiniLM-L6-v2_vs_paraphrase-multilingual-MiniLM-L12-v2": {
+      "valid_n": 50,
+      "pearson_r": 0.9375613672584711,
+      "pearson_p": 1.1772879486005172e-23,
+      "spearman_rho": 0.958703481392557,
+      "mae": 0.02514146,
+      "rmse": 0.03733563612662841,
+      "exact_match_rate": 0.0,
+      "within_005_rate": 0.88
+    },
+    "all-mpnet-base-v2_vs_paraphrase-multilingual-MiniLM-L12-v2": {
+      "valid_n": 50,
+      "pearson_r": 0.9306560043523474,
+      "pearson_p": 1.3491676594064347e-22,
+      "spearman_rho": 0.927875150060024,
+      "mae": 0.031639860000000006,
+      "rmse": 0.04531676442267255,
+      "exact_match_rate": 0.0,
+      "within_005_rate": 0.84
+    }
+  }
+}
